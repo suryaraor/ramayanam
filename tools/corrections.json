@@ -2846,7 +2846,7 @@
   "why": "వసిష్ఠ (ఠ)",
   "count": 1,
   "new": "వసిష్ఠాదులను",
-  "page": 25,
+  "page": 26,
   "version": "v1"
  },
  {
@@ -3486,7 +3486,7 @@
   "why": "అర్థ (థ)",
   "count": 1,
   "new": "సమర్థుడు",
-  "page": 51,
+  "page": 50,
   "version": "v1"
  },
  {
@@ -3496,7 +3496,7 @@
   "why": "ఠ",
   "count": 1,
   "new": "ధర్మిష్ఠమగు",
-  "page": 51,
+  "page": 50,
   "version": "v1"
  },
  {
@@ -3646,7 +3646,7 @@
   "why": "రథ (థ)",
   "count": 1,
   "new": "దశరథ",
-  "page": 57,
+  "page": 56,
   "version": "v1"
  },
  {
@@ -3666,7 +3666,7 @@
   "why": "రథ (థ)",
   "count": 1,
   "new": "రథముతోకూడ",
-  "page": 57,
+  "page": 58,
   "version": "v1"
  },
  {
@@ -3726,7 +3726,7 @@
   "why": "రథ (థ)",
   "count": 1,
   "new": "దశరథుడు",
-  "page": 63,
+  "page": 64,
   "version": "v1"
  },
  {
@@ -8396,7 +8396,7 @@
   "new": "మీరు లేని",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 59,
+  "page": 60,
   "version": "v2"
  },
  {
@@ -10166,7 +10166,7 @@
   "new": "పోవు",
   "why": "spelling (approved)",
   "count": 1,
-  "page": 30,
+  "page": 31,
   "version": "v4"
  },
  {
@@ -14088,5 +14088,1845 @@
   "new": "వసిష్ఠునకు",
   "page": 88,
   "version": "v5"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 1,
+  "old": "వెలితిననుభవించుచుందిరి",
+  "why": "చుండిరి",
+  "count": 1,
+  "new": "వెలితిననుభవించుచుండిరి",
+  "page": 2,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 1,
+  "old": "తలస్తూ",
+  "why": "తలచు",
+  "count": 1,
+  "new": "తలుస్తూ",
+  "page": 2,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 2,
+  "old": "చర్చించుంచుండెడి",
+  "why": "చుండెడి",
+  "count": 1,
+  "new": "చర్చించుచుండెడి",
+  "page": 2,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 4,
+  "old": "యమైనా",
+  "why": "ఏమైనా",
+  "count": 1,
+  "new": "యేమైనా",
+  "page": 3,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 5,
+  "old": "దశ రథ",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "దశరథ",
+  "page": 3,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 5,
+  "old": "సమకూర్చడని",
+  "why": "సమకూర్చుడు",
+  "count": 1,
+  "new": "సమకూర్చుడని",
+  "page": 3,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 6,
+  "old": "భవనముకు",
+  "why": "నకు",
+  "count": 1,
+  "new": "భవనమునకు",
+  "page": 4,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 6,
+  "old": "పట్టాభి శికతుడవు",
+  "why": "అభిషిక్తుడు",
+  "count": 1,
+  "new": "పట్టాభిషిక్తుడవు",
+  "page": 4,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 6,
+  "old": "తెలుకొనమని",
+  "why": "తెలుసుకొను",
+  "count": 1,
+  "new": "తెలుసుకొనమని",
+  "page": 4,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 7,
+  "old": "మూహూర్తమున",
+  "why": "ముహూర్తము",
+  "count": 1,
+  "new": "ముహూర్తమున",
+  "page": 4,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 7,
+  "old": "మందిరామునకు",
+  "why": "మందిరము",
+  "count": 1,
+  "new": "మందిరమునకు",
+  "page": 4,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 7,
+  "old": "చూడగొరు",
+  "why": "కోరు",
+  "count": 1,
+  "new": "చూడగోరు",
+  "page": 4,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 7,
+  "old": "అభిమత ములను",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "అభిమతములను",
+  "page": 5,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 7,
+  "old": "ఆత్మరుణమను",
+  "why": "ఋణము",
+  "count": 1,
+  "new": "ఆత్మఋణమను",
+  "page": 5,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 8,
+  "old": "రాశీయందు",
+  "why": "రాశి",
+  "count": 1,
+  "new": "రాశియందు",
+  "page": 5,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 8,
+  "old": "చేసేదను",
+  "why": "చేసెదను",
+  "count": 1,
+  "new": "చేసెదను",
+  "page": 5,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 9,
+  "old": "సక్ర మముగా",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "సక్రమముగా",
+  "page": 6,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 10,
+  "old": "ఆరాత్రి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ రాత్రి",
+  "page": 6,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 12,
+  "old": "మెడపైనుంది",
+  "why": "మేడ; నుండి",
+  "count": 1,
+  "new": "మేడపైనుండి",
+  "page": 7,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 13,
+  "old": "నిష్టూరముగా",
+  "why": "నిష్ఠూర (ఠ)",
+  "count": 1,
+  "new": "నిష్ఠూరముగా",
+  "page": 7,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 13,
+  "old": "పలికను",
+  "why": "పలికెను",
+  "count": 1,
+  "new": "పలికెను",
+  "page": 7,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 13,
+  "old": "భరతునికూడా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "భరతుని కూడా",
+  "page": 7,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 13,
+  "old": "రక్షయింము",
+  "why": "రక్షింపుము",
+  "count": 1,
+  "new": "రక్షింపుము",
+  "page": 7,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 14,
+  "old": "యువరాజా",
+  "why": "యువరాజ పట్టాభిషేకము",
+  "count": 1,
+  "new": "యువరాజ",
+  "page": 8,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 14,
+  "old": "కావాలయునో",
+  "why": "కావలయును",
+  "count": 1,
+  "new": "కావలయునో",
+  "page": 8,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 14,
+  "old": "పొందె",
+  "why": "పొందే",
+  "count": 1,
+  "new": "పొందే",
+  "page": 8,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 14,
+  "old": "శత్రుజ్ఞుల",
+  "why": "శత్రుఘ్న",
+  "count": 1,
+  "new": "శత్రుఘ్నుల",
+  "page": 8,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 14,
+  "old": "కన్నాయెక్కువ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కన్నా యెక్కువ",
+  "page": 8,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 15,
+  "old": "వలని",
+  "why": "వలన",
+  "count": 1,
+  "new": "వలన",
+  "page": 9,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 15,
+  "old": "నీకుమారునకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నీ కుమారునకు",
+  "page": 9,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 21,
+  "old": "మాహా",
+  "why": "మహా",
+  "count": 1,
+  "new": "మహా",
+  "page": 11,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 22,
+  "old": "ఈరోజే",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ రోజే",
+  "page": 11,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 22,
+  "old": "అక్కడెనున్న",
+  "why": "అక్కడ",
+  "count": 1,
+  "new": "అక్కడనున్న",
+  "page": 11,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 22,
+  "old": "కృద్ధులై",
+  "why": "క్రుద్ధ",
+  "count": 1,
+  "new": "క్రుద్ధులై",
+  "page": 11,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 23,
+  "old": "నీకేవరైనా",
+  "why": "ఎవరైనా",
+  "count": 1,
+  "new": "నీకెవరైనా",
+  "page": 12,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 23,
+  "old": "అప్రియముచేసినారా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "అప్రియము చేసినారా",
+  "page": 12,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 23,
+  "old": "నిర్దోషినాయినా",
+  "why": "ఐనా",
+  "count": 1,
+  "new": "నిర్దోషినైనా",
+  "page": 12,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 23,
+  "old": "దోషినాయినా",
+  "why": "ఐనా",
+  "count": 1,
+  "new": "దోషినైనా",
+  "page": 12,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 23,
+  "old": "వలేనా",
+  "why": "వలెను",
+  "count": 1,
+  "new": "వలెనా",
+  "page": 12,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 23,
+  "old": "ధన్యవంతుని",
+  "why": "ధనవంతుడు",
+  "count": 1,
+  "new": "ధనవంతుని",
+  "page": 12,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 23,
+  "old": "నిర్దనుణ్ణి",
+  "why": "నిర్ధన (ధ)",
+  "count": 1,
+  "new": "నిర్ధనుణ్ణి",
+  "page": 12,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 23,
+  "old": "కోరోక",
+  "why": "కోరిక",
+  "count": 1,
+  "new": "కోరిక",
+  "page": 12,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 26,
+  "old": "సార్థక్యము",
+  "why": "సార్థకము",
+  "count": 1,
+  "new": "సార్థకము",
+  "page": 13,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 27,
+  "old": "తెరుకొని",
+  "why": "తేరుకొను",
+  "count": 1,
+  "new": "తేరుకొని",
+  "page": 13,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 29,
+  "old": "చారమాంకములో",
+  "why": "చరమాంకము",
+  "count": 1,
+  "new": "చరమాంకములో",
+  "page": 14,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 29,
+  "old": "బ్రతుక లెను",
+  "why": "లేను",
+  "count": 1,
+  "new": "బ్రతుక లేను",
+  "page": 14,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 30,
+  "old": "కృద్ధురాలై",
+  "why": "క్రుద్ధ",
+  "count": 1,
+  "new": "క్రుద్ధురాలై",
+  "page": 14,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 30,
+  "old": "బ్రాహ్మణనునికి",
+  "why": "బ్రాహ్మణుడు",
+  "count": 1,
+  "new": "బ్రాహ్మణునికి",
+  "page": 14,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 30,
+  "old": "నెరవేరవేర్చక",
+  "why": "రెండుసార్లు టైపు",
+  "count": 1,
+  "new": "నెరవేర్చక",
+  "page": 14,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 30,
+  "old": "విషయమును",
+  "why": "కాలకూట విషము",
+  "count": 1,
+  "new": "విషమును",
+  "page": 15,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 31,
+  "old": "అతదేమి",
+  "why": "అతడు",
+  "count": 1,
+  "new": "అతడేమి",
+  "page": 15,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 33,
+  "old": "మృత్యువువు",
+  "why": "మృత్యువవు",
+  "count": 1,
+  "new": "మృత్యువవు",
+  "page": 15,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 34,
+  "old": "తీర్చుటకెల",
+  "why": "ఏల",
+  "count": 1,
+  "new": "తీర్చుటకేల",
+  "page": 16,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 35,
+  "old": "ఎడ్చుచూ",
+  "why": "ఏడ్చు",
+  "count": 1,
+  "new": "ఏడ్చుచూ",
+  "page": 16,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 35,
+  "old": "ప్రయత్నించున్నప్పుడే",
+  "why": "చు తప్పింది",
+  "count": 1,
+  "new": "ప్రయత్నించుచున్నప్పుడే",
+  "page": 16,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 35,
+  "old": "వైతాళికులోనరించు",
+  "why": "ఒనరించు",
+  "count": 1,
+  "new": "వైతాళికులొనరించు",
+  "page": 16,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 40,
+  "old": "వేసేను",
+  "why": "వేసెను",
+  "count": 1,
+  "new": "వేసెను",
+  "page": 18,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 41,
+  "old": "చూడగొరు",
+  "why": "కోరు",
+  "count": 1,
+  "new": "చూడగోరు",
+  "page": 18,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 43,
+  "old": "యుండిపోయేను",
+  "why": "పోయెను",
+  "count": 1,
+  "new": "యుండిపోయెను",
+  "page": 19,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 45,
+  "old": "పాటించేదనని",
+  "why": "పాటించెదను",
+  "count": 1,
+  "new": "పాటించెదనని",
+  "page": 19,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 46,
+  "old": "యెమో",
+  "why": "ఏమో",
+  "count": 1,
+  "new": "యేమో",
+  "page": 19,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 47,
+  "old": "భరతునను",
+  "why": "భరతునకు పట్టాభిషేకము",
+  "count": 1,
+  "new": "భరతునకు",
+  "page": 19,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 48,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 20,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 49,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 20,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 52,
+  "old": "పోవుటక నుమతింపు ము",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "పోవుటకనుమతింపుము",
+  "page": 22,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 57,
+  "old": "వచ్చనములను",
+  "why": "వచనము",
+  "count": 1,
+  "new": "వచనములను",
+  "page": 23,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 59,
+  "old": "తలదాల్చీ",
+  "why": "దాల్చి",
+  "count": 1,
+  "new": "తలదాల్చి",
+  "page": 24,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 62,
+  "old": "ప్రయణమునకై",
+  "why": "ప్రయాణము",
+  "count": 1,
+  "new": "ప్రయాణమునకై",
+  "page": 25,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 65,
+  "old": "నేర వేర్చెదనని",
+  "why": "నెరవేర్చు",
+  "count": 1,
+  "new": "నెరవేర్చెదనని",
+  "page": 26,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 68,
+  "old": "జీవించ లెను",
+  "why": "లేను",
+  "count": 1,
+  "new": "జీవించ లేను",
+  "page": 27,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 68,
+  "old": "పోదను",
+  "why": "పొద",
+  "count": 1,
+  "new": "పొదను",
+  "page": 27,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 68,
+  "old": "పొయెదవో",
+  "why": "పోయెదవు",
+  "count": 1,
+  "new": "పోయెదవో",
+  "page": 27,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 69,
+  "old": "వంఛితుడై",
+  "why": "వంచిత (చ)",
+  "count": 1,
+  "new": "వంచితుడై",
+  "page": 27,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 70,
+  "old": "సనాధవే",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "సనాథవే",
+  "page": 27,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 70,
+  "old": "అనాధవు",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "అనాథవు",
+  "page": 27,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 71,
+  "old": "పోగొరునట్లు",
+  "why": "కోరు",
+  "count": 1,
+  "new": "పోగోరునట్లు",
+  "page": 28,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 73,
+  "old": "నీకేట్టి",
+  "why": "ఎట్టి",
+  "count": 1,
+  "new": "నీకెట్టి",
+  "page": 28,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 74,
+  "old": "మమ్మానదింపజేయుమని",
+  "why": "ఆనందించు",
+  "count": 1,
+  "new": "మమ్మానందింపజేయుమని",
+  "page": 28,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 75,
+  "old": "నియమయంబున",
+  "why": "నియమము",
+  "count": 1,
+  "new": "నియమంబున",
+  "page": 29,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 75,
+  "old": "నాధా",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "నాథా",
+  "page": 29,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 75,
+  "old": "ముఖ్యములో",
+  "why": "ముఖము",
+  "count": 1,
+  "new": "ముఖములో",
+  "page": 29,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 76,
+  "old": "సన్నద్ధమైనమై",
+  "why": "రెండుసార్లు టైపు",
+  "count": 1,
+  "new": "సన్నద్ధమై",
+  "page": 29,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 76,
+  "old": "శృత",
+  "why": "శ్రుతకీర్తి",
+  "count": 1,
+  "new": "శ్రుత",
+  "page": 30,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 76,
+  "old": "కొరరాదు",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరరాదు",
+  "page": 30,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 76,
+  "old": "పరచర్యలతో",
+  "why": "పరిచర్య",
+  "count": 1,
+  "new": "పరిచర్యలతో",
+  "page": 30,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 77,
+  "old": "నాధా",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "నాథా",
+  "page": 29,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 79,
+  "old": "దోరికిన",
+  "why": "దొరుకు",
+  "count": 1,
+  "new": "దొరికిన",
+  "page": 31,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 79,
+  "old": "త్రిలోక్యాధి",
+  "why": "త్రైలోక్యము",
+  "count": 1,
+  "new": "త్రైలోక్యాధి",
+  "page": 31,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 80,
+  "old": "సంవత్సరములనినిన",
+  "why": "రెండుసార్లు టైపు",
+  "count": 1,
+  "new": "సంవత్సరములనిన",
+  "page": 31,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 81,
+  "old": "లేక్కువ",
+  "why": "ఎక్కువ",
+  "count": 1,
+  "new": "లెక్కువ",
+  "page": 32,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 81,
+  "old": "బురుదతో",
+  "why": "బురద",
+  "count": 1,
+  "new": "బురదతో",
+  "page": 32,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 81,
+  "old": "విచ్చల వీడి",
+  "why": "విచ్చలవిడి",
+  "count": 1,
+  "new": "విచ్చల విడి",
+  "page": 32,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 82,
+  "old": "వలని",
+  "why": "వలన",
+  "count": 1,
+  "new": "వలన",
+  "page": 32,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 83,
+  "old": "నిష్టూరముగా",
+  "why": "నిష్ఠూర (ఠ)",
+  "count": 1,
+  "new": "నిష్ఠూరముగా",
+  "page": 32,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 83,
+  "old": "నీకేలాటి",
+  "why": "ఎలాటి",
+  "count": 1,
+  "new": "నీకెలాటి",
+  "page": 33,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 84,
+  "old": "హేతువాయినచో",
+  "why": "ఐనచో",
+  "count": 1,
+  "new": "హేతువైనచో",
+  "page": 33,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 86,
+  "old": "రక్షకులేవరు",
+  "why": "ఎవరు",
+  "count": 1,
+  "new": "రక్షకులెవరు",
+  "page": 34,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 90,
+  "old": "ఆగస్త్యునికి",
+  "why": "అగస్త్య",
+  "count": 1,
+  "new": "అగస్త్యునికి",
+  "page": 35,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 95,
+  "old": "హాహా కార్యములు",
+  "why": "హాహాకారము",
+  "count": 1,
+  "new": "హాహా కారములు",
+  "page": 37,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 96,
+  "old": "నీవు నీవిప్పుడు",
+  "why": "రెండుసార్లు టైపు",
+  "count": 1,
+  "new": "నీవిప్పుడు",
+  "page": 37,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 99,
+  "old": "కొరికలెవీ",
+  "why": "కోరిక; ఏవీ",
+  "count": 1,
+  "new": "కోరికలేవీ",
+  "page": 38,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 101,
+  "old": "సుమమంత్రుడు",
+  "why": "సుమంత్రుడు",
+  "count": 1,
+  "new": "సుమంత్రుడు",
+  "page": 39,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 101,
+  "old": "చేయునచూ",
+  "why": "చేయుచూ",
+  "count": 1,
+  "new": "చేయుచూ",
+  "page": 39,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 101,
+  "old": "ఆకార్యమునయినా",
+  "why": "అకార్యము",
+  "count": 1,
+  "new": "అకార్యమునయినా",
+  "page": 39,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 102,
+  "old": "పొయెదము",
+  "why": "పోయెదము",
+  "count": 1,
+  "new": "పోయెదము",
+  "page": 39,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 102,
+  "old": "చెట్టునునరికి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "చెట్టును నరికి",
+  "page": 39,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 102,
+  "old": "తెనె",
+  "why": "తేనె",
+  "count": 1,
+  "new": "తేనె",
+  "page": 39,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 103,
+  "old": "పీపీలికము",
+  "why": "పిపీలికము (చీమ)",
+  "count": 1,
+  "new": "పిపీలికము",
+  "page": 40,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 104,
+  "old": "తద్క్షణమే",
+  "why": "తత్క్షణము",
+  "count": 1,
+  "new": "తత్క్షణమే",
+  "page": 40,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 104,
+  "old": "లెదా",
+  "why": "లేదా",
+  "count": 1,
+  "new": "లేదా",
+  "page": 40,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 106,
+  "old": "కొమార్తెలకు",
+  "why": "కుమార్తె",
+  "count": 1,
+  "new": "కుమార్తెలకు",
+  "page": 40,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 109,
+  "old": "శత్రువువు",
+  "why": "శత్రువవు",
+  "count": 1,
+  "new": "శత్రువవు",
+  "page": 41,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 109,
+  "old": "కొరినప్పుడే",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరినప్పుడే",
+  "page": 41,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 116,
+  "old": "చేరుప",
+  "why": "చెరుపు (నాశనము)",
+  "count": 1,
+  "new": "చెరుప",
+  "page": 43,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 117,
+  "old": "పొవుదము",
+  "why": "పోవు",
+  "count": 1,
+  "new": "పోవుదము",
+  "page": 43,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 117,
+  "old": "రాముడేచ్చట",
+  "why": "ఎచ్చట",
+  "count": 1,
+  "new": "రాముడెచ్చట",
+  "page": 43,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 118,
+  "old": "కొరినట్లెంత",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరినట్లెంత",
+  "page": 44,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 118,
+  "old": "కొరలేదు",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరలేదు",
+  "page": 44,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 119,
+  "old": "లోకనాధుడైన",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "లోకనాథుడైన",
+  "page": 44,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 119,
+  "old": "నాధుడుగా",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "నాథుడుగా",
+  "page": 44,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 119,
+  "old": "అనాధ",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "అనాథ",
+  "page": 44,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 120,
+  "old": "దహించు వేయు",
+  "why": "దహించివేయు",
+  "count": 1,
+  "new": "దహించి వేయు",
+  "page": 45,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 122,
+  "old": "రొదనము",
+  "why": "రోదనము",
+  "count": 1,
+  "new": "రోదనము",
+  "page": 45,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 122,
+  "old": "కోషాగారమునుండి",
+  "why": "కోశాగారము (శ)",
+  "count": 1,
+  "new": "కోశాగారమునుండి",
+  "page": 45,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 124,
+  "old": "చేసేదను",
+  "why": "చేసెదను",
+  "count": 1,
+  "new": "చేసెదను",
+  "page": 46,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 124,
+  "old": "పొల్చకుము",
+  "why": "పోల్చు",
+  "count": 1,
+  "new": "పోల్చకుము",
+  "page": 46,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 125,
+  "old": "శ్రీఘ్రము",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రము",
+  "page": 46,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 125,
+  "old": "పక్షులవలే",
+  "why": "వలె",
+  "count": 1,
+  "new": "పక్షులవలె",
+  "page": 46,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 125,
+  "old": "రొదనము",
+  "why": "రోదనము",
+  "count": 1,
+  "new": "రోదనము",
+  "page": 46,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 128,
+  "old": "కొరిరి",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరిరి",
+  "page": 47,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 128,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 47,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 129,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 47,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 129,
+  "old": "తొలుము",
+  "why": "తోలు",
+  "count": 1,
+  "new": "తోలుము",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 130,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 130,
+  "old": "రావలేనని",
+  "why": "వలెను",
+  "count": 1,
+  "new": "రావలెనని",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 130,
+  "old": "యున్నాదో",
+  "why": "ఉన్నదో",
+  "count": 1,
+  "new": "యున్నదో",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 130,
+  "old": "వార",
+  "why": "వారి రోదన",
+  "count": 1,
+  "new": "వారి",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 131,
+  "old": "వీచడయ్యే",
+  "why": "అయ్యె",
+  "count": 1,
+  "new": "వీచడయ్యె",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 131,
+  "old": "కాయడయ్యే",
+  "why": "అయ్యె",
+  "count": 1,
+  "new": "కాయడయ్యె",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 131,
+  "old": "చూపట్టేను",
+  "why": "చూపట్టెను",
+  "count": 1,
+  "new": "చూపట్టెను",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 131,
+  "old": "పక్షాయదులు",
+  "why": "పక్షి+ఆదులు",
+  "count": 1,
+  "new": "పక్ష్యాదులు",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 131,
+  "old": "నిశబద్ధముగా",
+  "why": "నిశ్శబ్దము",
+  "count": 1,
+  "new": "నిశ్శబ్దముగా",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 132,
+  "old": "ఇప్పటినుంది",
+  "why": "నుండి",
+  "count": 1,
+  "new": "ఇప్పటినుండి",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 132,
+  "old": "నీపరివారమును",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నీ పరివారమును",
+  "page": 48,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 133,
+  "old": "నోల్లక",
+  "why": "ఒల్లక",
+  "count": 1,
+  "new": "నొల్లక",
+  "page": 49,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 136,
+  "old": "యావువలే",
+  "why": "వలె",
+  "count": 1,
+  "new": "యావువలె",
+  "page": 50,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 137,
+  "old": "బోయేను",
+  "why": "పోయెను",
+  "count": 1,
+  "new": "బోయెను",
+  "page": 50,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 139,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 51,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 142,
+  "old": "అడ్డగించుచున్నాదాయనునట్లు",
+  "why": "ఉన్నదా",
+  "count": 1,
+  "new": "అడ్డగించుచున్నదాయనునట్లు",
+  "page": 52,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 145,
+  "old": "నిద్రలొ",
+  "why": "లో",
+  "count": 1,
+  "new": "నిద్రలో",
+  "page": 53,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 145,
+  "old": "పొగలిగెను",
+  "why": "పోవు",
+  "count": 1,
+  "new": "పోగలిగెను",
+  "page": 53,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 145,
+  "old": "వంఛితులమయితిమని",
+  "why": "వంచిత (చ)",
+  "count": 1,
+  "new": "వంచితులమయితిమని",
+  "page": 53,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 146,
+  "old": "పోటీ",
+  "why": "సూటిపోటి మాటలు",
+  "count": 1,
+  "new": "పోటి",
+  "page": 53,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 147,
+  "old": "రొదనమే",
+  "why": "రోదనము",
+  "count": 1,
+  "new": "రోదనమే",
+  "page": 54,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 147,
+  "old": "లెదా",
+  "why": "లేదా",
+  "count": 1,
+  "new": "లేదా",
+  "page": 54,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 149,
+  "old": "పలుకెను",
+  "why": "పలికెను",
+  "count": 1,
+  "new": "పలికెను",
+  "page": 55,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 149,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 55,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 149,
+  "old": "ఛాయలొ",
+  "why": "లో",
+  "count": 1,
+  "new": "ఛాయలో",
+  "page": 55,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 151,
+  "old": "తెచ్చిని",
+  "why": "తెచ్చిన",
+  "count": 1,
+  "new": "తెచ్చిన",
+  "page": 55,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 153,
+  "old": "మాహా",
+  "why": "మహా",
+  "count": 1,
+  "new": "మహా",
+  "page": 56,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 155,
+  "old": "పొయెదము",
+  "why": "పోయెదము",
+  "count": 1,
+  "new": "పోయెదము",
+  "page": 57,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 156,
+  "old": "పట్టాభి శక్తుని",
+  "why": "అభిషిక్తుడు",
+  "count": 1,
+  "new": "పట్టాభిషిక్తుని",
+  "page": 57,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 160,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 58,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 162,
+  "old": "పరిస్థితిలను",
+  "why": "పరిస్థితులు",
+  "count": 1,
+  "new": "పరిస్థితులను",
+  "page": 59,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 162,
+  "old": "భు మండలాన్ని",
+  "why": "భూమండలము",
+  "count": 1,
+  "new": "భూ మండలాన్ని",
+  "page": 59,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 164,
+  "old": "మీవేంటనే",
+  "why": "వెంట",
+  "count": 1,
+  "new": "మీవెంటనే",
+  "page": 60,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 165,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 60,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 169,
+  "old": "భాగ్యమును",
+  "why": "మధ్య భాగము",
+  "count": 1,
+  "new": "భాగమును",
+  "page": 62,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 174,
+  "old": "చిత్రకూత",
+  "why": "చిత్రకూటము",
+  "count": 1,
+  "new": "చిత్రకూట",
+  "page": 63,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 174,
+  "old": "గూడచారుల",
+  "why": "గూఢచారి (ఢ)",
+  "count": 1,
+  "new": "గూఢచారుల",
+  "page": 63,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 176,
+  "old": "కక్ష్యలొ",
+  "why": "లో",
+  "count": 1,
+  "new": "కక్ష్యలో",
+  "page": 63,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 178,
+  "old": "తెరుకొని",
+  "why": "తేరుకొను",
+  "count": 1,
+  "new": "తేరుకొని",
+  "page": 64,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 179,
+  "old": "ప్రాణామము",
+  "why": "ప్రణామము",
+  "count": 1,
+  "new": "ప్రణామము",
+  "page": 64,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 181,
+  "old": "రాజైన",
+  "why": "తండ్రియైనా రాజైనా బంధువైనా",
+  "count": 1,
+  "new": "రాజైనా",
+  "page": 65,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 185,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 66,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 186,
+  "old": "బ్రతుకలెను",
+  "why": "లేను",
+  "count": 1,
+  "new": "బ్రతుకలేను",
+  "page": 67,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 186,
+  "old": "బోయేను",
+  "why": "పోయెను",
+  "count": 1,
+  "new": "బోయెను",
+  "page": 67,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 187,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 67,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 189,
+  "old": "ముహర్షుల",
+  "why": "మహర్షి",
+  "count": 1,
+  "new": "మహర్షుల",
+  "page": 68,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 189,
+  "old": "హ",
+  "why": "హా రామా హా సీతా",
+  "count": 1,
+  "new": "హా",
+  "page": 68,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 191,
+  "old": "సింహా",
+  "why": "సింహ శార్దూలాలు",
+  "count": 1,
+  "new": "సింహ",
+  "page": 68,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 193,
+  "old": "పెనిమిటీయే",
+  "why": "పెనిమిటి",
+  "count": 1,
+  "new": "పెనిమిటియే",
+  "page": 69,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 193,
+  "old": "చేసితివు",
+  "why": "చేసితివి",
+  "count": 1,
+  "new": "చేసితివి",
+  "page": 69,
+  "version": "v6"
+ },
+ {
+  "part": "02-ayodhya-kanda-part-1",
+  "para": 193,
+  "old": "తెరుకొని",
+  "why": "తేరుకొను",
+  "count": 1,
+  "new": "తేరుకొని",
+  "page": 69,
+  "version": "v6"
  }
 ]

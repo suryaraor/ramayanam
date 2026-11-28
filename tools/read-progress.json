@@ -1,9 +1,10 @@
 {
- "part": "02-ayodhya-kanda-part-1",
+ "part": "03-ayodhya-kanda-part-2",
  "page": 1,
  "per_run": 8,
  "finished": [
-  "01-bala-kanda"
+  "01-bala-kanda",
+  "02-ayodhya-kanda-part-1"
  ],
- "runs": 14
+ "runs": 25
 }
