@@ -113,5 +113,12 @@
   "commit": "f7e4d26",
   "title": "83 approved spelling and quote-mark suggestions",
   "punct": {}
+ },
+ {
+  "id": "v5",
+  "date": "2026-11-28",
+  "commit": "",
+  "title": "Careful read-through: Bala Kanda",
+  "punct": {}
  }
 ]

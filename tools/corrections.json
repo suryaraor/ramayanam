@@ -86,7 +86,7 @@
   "why": "గుణములను",
   "count": 1,
   "new": "భగవద్గుణములను",
-  "page": 2,
+  "page": 3,
   "version": "v1"
  },
  {
@@ -836,7 +836,7 @@
   "why": "అర్థ (థ)",
   "count": 1,
   "new": "అభ్యర్థనను",
-  "page": 22,
+  "page": 23,
   "version": "v1"
  },
  {
@@ -1016,7 +1016,7 @@
   "why": "సిద్ధ (ధ)",
   "count": 1,
   "new": "సిద్ధి",
-  "page": 32,
+  "page": 31,
   "version": "v1"
  },
  {
@@ -1646,7 +1646,7 @@
   "why": "రథ (థ)",
   "count": 1,
   "new": "మహారథుడు",
-  "page": 65,
+  "page": 64,
   "version": "v1"
  },
  {
@@ -1656,7 +1656,7 @@
   "why": "దృఢ",
   "count": 1,
   "new": "దృఢ",
-  "page": 65,
+  "page": 64,
   "version": "v1"
  },
  {
@@ -2046,7 +2046,7 @@
   "why": "రథ (థ)",
   "count": 1,
   "new": "దశరథుడు",
-  "page": 82,
+  "page": 81,
   "version": "v1"
  },
  {
@@ -7626,7 +7626,7 @@
   "new": "విధంగా మాట",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 22,
+  "page": 23,
   "version": "v2"
  },
  {
@@ -7766,7 +7766,7 @@
   "new": "అని తెలిపిరి",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 33,
+  "page": 32,
   "version": "v2"
  },
  {
@@ -7856,7 +7856,7 @@
   "new": "మరొక భార్య",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 41,
+  "page": 40,
   "version": "v2"
  },
  {
@@ -7876,7 +7876,7 @@
   "new": "లేనిచో యజ్ఞమునకు",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 42,
+  "page": 41,
   "version": "v2"
  },
  {
@@ -8296,7 +8296,7 @@
   "new": "తెలుసుకొని ఇచ్చటికి",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 86,
+  "page": 87,
   "version": "v2"
  },
  {
@@ -8306,7 +8306,7 @@
   "new": "నన్ను పరాక్రమ",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 86,
+  "page": 87,
   "version": "v2"
  },
  {
@@ -9926,7 +9926,7 @@
   "new": "వేడుకొనెను",
   "why": "spelling (approved)",
   "count": 1,
-  "page": 66,
+  "page": 65,
   "version": "v4"
  },
  {
@@ -9976,7 +9976,7 @@
   "new": "వేడుకొనెను",
   "why": "spelling (approved)",
   "count": 1,
-  "page": 70,
+  "page": 71,
   "version": "v4"
  },
  {
@@ -10046,7 +10046,7 @@
   "new": "వసిష్ఠుడు",
   "why": "వసిష్ఠ (స), as elsewhere in the book",
   "count": 1,
-  "page": 82,
+  "page": 81,
   "version": "v4"
  },
  {
@@ -10898,5 +10898,3195 @@
   "count": 1,
   "page": 33,
   "version": "v4"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 6,
+  "old": "నాధుడైన",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "నాథుడైన",
+  "page": 3,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 9,
+  "old": "కుటీరమేపరచుకొని",
+  "why": "ఏర్పరచు (ర్ తప్పింది)",
+  "count": 1,
+  "new": "కుటీరమేర్పరచుకొని",
+  "page": 4,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 9,
+  "old": "భరతును",
+  "why": "భరతుని",
+  "count": 1,
+  "new": "భరతుని",
+  "page": 4,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 10,
+  "old": "ఆమోఘమైన",
+  "why": "అమోఘ",
+  "count": 1,
+  "new": "అమోఘమైన",
+  "page": 4,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 10,
+  "old": "శస్త్రా స్త్రములను",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "శస్త్రాస్త్రములను",
+  "page": 4,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 10,
+  "old": "సీత పహరించెనని",
+  "why": "సీతను + అపహరించెను",
+  "count": 1,
+  "new": "సీతనపహరించెనని",
+  "page": 4,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 14,
+  "old": "దురవస్తను",
+  "why": "అవస్థ (థ)",
+  "count": 1,
+  "new": "దురవస్థను",
+  "page": 6,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 14,
+  "old": "నున్నదనిశిష్యుడైన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నున్నదని శిష్యుడైన",
+  "page": 6,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 15,
+  "old": "ఆశ్రమమునకుచేరెను",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆశ్రమమునకు చేరెను",
+  "page": 6,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 16,
+  "old": "సర్వోప చారములనొనరించి",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "సర్వోపచారములనొనరించి",
+  "page": 6,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 17,
+  "old": "అజ్ఞాపించెను",
+  "why": "ఆజ్ఞ",
+  "count": 1,
+  "new": "ఆజ్ఞాపించెను",
+  "page": 7,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 17,
+  "old": "సంధిగ్ధములో",
+  "why": "సందిగ్ధ",
+  "count": 1,
+  "new": "సందిగ్ధములో",
+  "page": 7,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 17,
+  "old": "చందస్సులోనే",
+  "why": "ఛందస్సు (ఛ)",
+  "count": 1,
+  "new": "ఛందస్సులోనే",
+  "page": 7,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 18,
+  "old": "గాధలు",
+  "why": "గాథ (థ)",
+  "count": 1,
+  "new": "గాథలు",
+  "page": 7,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 18,
+  "old": "గాధ",
+  "why": "గాథ (థ)",
+  "count": 1,
+  "new": "గాథ",
+  "page": 8,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 19,
+  "old": "ఆమూలాగ్రముగావిశదము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆమూలాగ్రముగా విశదము",
+  "page": 8,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 24,
+  "old": "ధర్మములనాచారించుచు",
+  "why": "ఆచరించు",
+  "count": 1,
+  "new": "ధర్మములనాచరించుచు",
+  "page": 9,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 25,
+  "old": "పూరోహితులుగా",
+  "why": "పురోహిత",
+  "count": 1,
+  "new": "పురోహితులుగా",
+  "page": 10,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 26,
+  "old": "సంతన",
+  "why": "సంతాన",
+  "count": 1,
+  "new": "సంతాన",
+  "page": 10,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 26,
+  "old": "పూరోహితులతో",
+  "why": "పురోహిత",
+  "count": 1,
+  "new": "పురోహితులతో",
+  "page": 10,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 28,
+  "old": "ఒకసమాచారమును",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఒక సమాచారమును",
+  "page": 11,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 30,
+  "old": "దేశాన్నిరోమపాదుడనే",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "దేశాన్ని రోమపాదుడనే",
+  "page": 11,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 30,
+  "old": "పరిపాలించుండెను",
+  "why": "చు తప్పింది",
+  "count": 1,
+  "new": "పరిపాలించుచుండెను",
+  "page": 11,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 30,
+  "old": "అను నుడివిరి",
+  "why": "అని",
+  "count": 1,
+  "new": "అని నుడివిరి",
+  "page": 11,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 31,
+  "old": "గురికావాలసి",
+  "why": "కావలసి",
+  "count": 1,
+  "new": "గురికావలసి",
+  "page": 12,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 31,
+  "old": "ఆరణ్యమునకు",
+  "why": "అరణ్యము",
+  "count": 1,
+  "new": "అరణ్యమునకు",
+  "page": 12,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 31,
+  "old": "నేర్పరచుకొని కొని",
+  "why": "రెండుసార్లు పడిన పదం",
+  "count": 1,
+  "new": "నేర్పరచుకొని",
+  "page": 12,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 32,
+  "old": "కాక తాళీయంగా",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "కాకతాళీయంగా",
+  "page": 12,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 32,
+  "old": "వేశ",
+  "why": "వేషధారణ (ష)",
+  "count": 1,
+  "new": "వేష",
+  "page": 12,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 32,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 13,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 33,
+  "old": "సత్కరించించ",
+  "why": "రెండుసార్లు పడిన అక్షరం",
+  "count": 1,
+  "new": "సత్కరించ",
+  "page": 13,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 38,
+  "old": "బ్రహ్మణోత్తములు",
+  "why": "బ్రాహ్మణ",
+  "count": 1,
+  "new": "బ్రాహ్మణోత్తములు",
+  "page": 15,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 39,
+  "old": "నిర్వర్తింపజేసేను",
+  "why": "చేసెను",
+  "count": 1,
+  "new": "నిర్వర్తింపజేసెను",
+  "page": 16,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 40,
+  "old": "కొరలేదు",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరలేదు",
+  "page": 16,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 43,
+  "old": "ప్రాజా పత్య",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "ప్రాజాపత్య",
+  "page": 17,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 43,
+  "old": "తెలుపెను",
+  "why": "తెలిపెను",
+  "count": 1,
+  "new": "తెలిపెను",
+  "page": 17,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 44,
+  "old": "ఎనమిదవభాగము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఎనమిదవ భాగము",
+  "page": 18,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 46,
+  "old": "సుశేనుడు",
+  "why": "సుషేణుడు (పేరు)",
+  "count": 1,
+  "new": "సుషేణుడు",
+  "page": 18,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 46,
+  "old": "పరాక్రములు",
+  "why": "మ తప్పింది",
+  "count": 1,
+  "new": "పరాక్రమములు",
+  "page": 18,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 48,
+  "old": "ఉఛ్ఛ",
+  "why": "ఉచ్చ స్థానము",
+  "count": 1,
+  "new": "ఉచ్చ",
+  "page": 19,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 49,
+  "old": "నామకారణోత్సవాలు",
+  "why": "నామకరణ",
+  "count": 1,
+  "new": "నామకరణోత్సవాలు",
+  "page": 20,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 50,
+  "old": "ఆమోఘమైన",
+  "why": "అమోఘ",
+  "count": 1,
+  "new": "అమోఘమైన",
+  "page": 20,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 51,
+  "old": "భరతు",
+  "why": "ఆనంద భరితుడు",
+  "count": 1,
+  "new": "భరితు",
+  "page": 21,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 52,
+  "old": "చంపుటము",
+  "why": "చంపుటకు",
+  "count": 1,
+  "new": "చంపుటకు",
+  "page": 21,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 53,
+  "old": "నాయజ్ఞము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నా యజ్ఞము",
+  "page": 22,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 54,
+  "old": "పడునాలుగేండ్లు",
+  "why": "పదునాలుగు",
+  "count": 1,
+  "new": "పదునాలుగేండ్లు",
+  "page": 22,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 54,
+  "old": "అక్షౌహిని",
+  "why": "అక్షౌహిణి (ణ)",
+  "count": 1,
+  "new": "అక్షౌహిణి",
+  "page": 22,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 55,
+  "old": "భయగ్రస్థులైరి",
+  "why": "గ్రస్త (త)",
+  "count": 1,
+  "new": "భయగ్రస్తులైరి",
+  "page": 23,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 56,
+  "old": "ధనుర్విద్యలొ",
+  "why": "లో",
+  "count": 1,
+  "new": "ధనుర్విద్యలో",
+  "page": 23,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 58,
+  "old": "మనస్పూర్తిగా",
+  "why": "స్ఫూర్తి (ఫ)",
+  "count": 1,
+  "new": "మనస్ఫూర్తిగా",
+  "page": 23,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 61,
+  "old": "పాదములోత్తుచూ",
+  "why": "ఒత్తు",
+  "count": 1,
+  "new": "పాదములొత్తుచూ",
+  "page": 24,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 63,
+  "old": "తెలుపమనీ",
+  "why": "అని",
+  "count": 1,
+  "new": "తెలుపమని",
+  "page": 25,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 63,
+  "old": "ఈప్రాంతమున",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ ప్రాంతమున",
+  "page": 25,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 63,
+  "old": "మన్మధుడు",
+  "why": "మన్మథ (థ)",
+  "count": 3,
+  "new": "మన్మథుడు",
+  "page": 25,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 63,
+  "old": "ఆశరీరుడయ్యెను",
+  "why": "అశరీరి",
+  "count": 1,
+  "new": "అశరీరుడయ్యెను",
+  "page": 25,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 65,
+  "old": "కార్యక్రమములనాచారించిన",
+  "why": "ఆచరించు",
+  "count": 1,
+  "new": "కార్యక్రమములనాచరించిన",
+  "page": 26,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 65,
+  "old": "రాముడడగగా",
+  "why": "అడుగు",
+  "count": 1,
+  "new": "రాముడడుగగా",
+  "page": 26,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 70,
+  "old": "ఆగస్త్యుని",
+  "why": "అగస్త్య",
+  "count": 3,
+  "new": "అగస్త్యుని",
+  "page": 27,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 71,
+  "old": "సహాయము సహాయము",
+  "why": "రెండుసార్లు పడిన పదం",
+  "count": 1,
+  "new": "సహాయము",
+  "page": 28,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 72,
+  "old": "తప్పకవధింతుము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "తప్పక వధింతుము",
+  "page": 28,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 73,
+  "old": "అన్నీ వైపులానుండి",
+  "why": "అన్ని వైపుల",
+  "count": 1,
+  "new": "అన్ని వైపులనుండి",
+  "page": 28,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 74,
+  "old": "తాటకపైచూపించిన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "తాటకపై చూపించిన",
+  "page": 29,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 78,
+  "old": "గదలనిచ్చెదనుస్వీకరింపుము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "గదలనిచ్చెదను స్వీకరింపుము",
+  "page": 31,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 80,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 31,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 81,
+  "old": "కల్యా ణార్థమై",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "కల్యాణార్థమై",
+  "page": 31,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 81,
+  "old": "కొలదియాగములు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కొలది యాగములు",
+  "page": 31,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 82,
+  "old": "తపమాచారించెను",
+  "why": "ఆచరించు",
+  "count": 1,
+  "new": "తపమాచరించెను",
+  "page": 32,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 82,
+  "old": "కొరిరి",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరిరి",
+  "page": 32,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 83,
+  "old": "నిర్వ హించి",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "నిర్వహించి",
+  "page": 32,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 85,
+  "old": "ఆహవనీయాగ్నిజ్వాలలు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆహవనీయాగ్ని జ్వాలలు",
+  "page": 32,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 86,
+  "old": "ఈసిద్ధాశ్రమము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ సిద్ధాశ్రమము",
+  "page": 33,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 86,
+  "old": "పేరునుసార్థకము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "పేరును సార్థకము",
+  "page": 33,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 87,
+  "old": "కార్యక్రములు",
+  "why": "మ తప్పింది",
+  "count": 1,
+  "new": "కార్యక్రమములు",
+  "page": 33,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 88,
+  "old": "కిట్లని",
+  "why": "ఇట్లని",
+  "count": 1,
+  "new": "ఇట్లని",
+  "page": 33,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 88,
+  "old": "ధనస్సు",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సు",
+  "page": 34,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 89,
+  "old": "వీరిగృహములో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వీరి గృహములో",
+  "page": 34,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 90,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 34,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 92,
+  "old": "కలిగునని",
+  "why": "కలుగు",
+  "count": 1,
+  "new": "కలుగునని",
+  "page": 35,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 93,
+  "old": "మెమెరుగుదుము",
+  "why": "మేము",
+  "count": 1,
+  "new": "మేమెరుగుదుము",
+  "page": 35,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 93,
+  "old": "పడవీచ్యుతులను",
+  "why": "పదవీచ్యుతుడు",
+  "count": 1,
+  "new": "పదవీచ్యుతుని",
+  "page": 35,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 94,
+  "old": "శరీరంలోని",
+  "why": "లోనికి ప్రవేశించి",
+  "count": 1,
+  "new": "శరీరంలోనికి",
+  "page": 35,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 97,
+  "old": "యెడప్రసన్నుడై",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "యెడ ప్రసన్నుడై",
+  "page": 36,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 100,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 37,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 100,
+  "old": "మహర్శినడిగిరి",
+  "why": "మహర్షి (ష)",
+  "count": 1,
+  "new": "మహర్షినడిగిరి",
+  "page": 37,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 101,
+  "old": "కొరిరి",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరిరి",
+  "page": 37,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 102,
+  "old": "త్రిపధగ",
+  "why": "పథ (థ)",
+  "count": 1,
+  "new": "త్రిపథగ",
+  "page": 38,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 103,
+  "old": "మన్మధ",
+  "why": "మన్మథ (థ)",
+  "count": 1,
+  "new": "మన్మథ",
+  "page": 38,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 103,
+  "old": "కలిగబోయేపుత్రుని",
+  "why": "కలుగు; కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కలుగబోయే పుత్రుని",
+  "page": 38,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 106,
+  "old": "మాకోక",
+  "why": "ఒక",
+  "count": 1,
+  "new": "మాకొక",
+  "page": 39,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 108,
+  "old": "బాలునకుతల్లులయిరి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "బాలునకు తల్లులయిరి",
+  "page": 40,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 108,
+  "old": "గర్భమునుంది",
+  "why": "నుండి",
+  "count": 1,
+  "new": "గర్భమునుండి",
+  "page": 40,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 108,
+  "old": "చ్యుతుడైనయందుకు",
+  "why": "అందుకు",
+  "count": 1,
+  "new": "చ్యుతుడైనందుకు",
+  "page": 40,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 108,
+  "old": "అతడుస్కంధుడనిపిలువ",
+  "why": "స్కందుడు; కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "అతడు స్కందుడని పిలువ",
+  "page": 40,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 108,
+  "old": "కార్తీకేయుడని",
+  "why": "కార్తికేయ",
+  "count": 1,
+  "new": "కార్తికేయుడని",
+  "page": 40,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 110,
+  "old": "ఈపిల్లలు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ పిల్లలు",
+  "page": 41,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 112,
+  "old": "అసమంజుమని",
+  "why": "అసమంజుని",
+  "count": 1,
+  "new": "అసమంజుని",
+  "page": 41,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 115,
+  "old": "ఆశ్వాన్వేశన",
+  "why": "అశ్వ + అన్వేషణ",
+  "count": 1,
+  "new": "అశ్వాన్వేషణ",
+  "page": 42,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 115,
+  "old": "వేసేను",
+  "why": "వేసెను",
+  "count": 1,
+  "new": "వేసెను",
+  "page": 42,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 116,
+  "old": "దిగ్గజముల ను",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "దిగ్గజములను",
+  "page": 42,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 119,
+  "old": "పుత్రలు",
+  "why": "పుత్రులు",
+  "count": 1,
+  "new": "పుత్రులు",
+  "page": 43,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 119,
+  "old": "పొగలవని",
+  "why": "పోగలవు",
+  "count": 1,
+  "new": "పోగలవని",
+  "page": 43,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 120,
+  "old": "పాతాలమున",
+  "why": "పాతాళ (ళ)",
+  "count": 1,
+  "new": "పాతాళమున",
+  "page": 43,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 120,
+  "old": "పడియున్నతన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "పడియున్న తన",
+  "page": 43,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 121,
+  "old": "లోకంప్రాప్తించును",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "లోకం ప్రాప్తించును",
+  "page": 44,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 121,
+  "old": "ఆశ్వాన్ని",
+  "why": "అశ్వము",
+  "count": 1,
+  "new": "అశ్వాన్ని",
+  "page": 44,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 121,
+  "old": "తెసుకొని",
+  "why": "తీసుకొని",
+  "count": 1,
+  "new": "తీసుకొని",
+  "page": 44,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 121,
+  "old": "వర్తియాగ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వర్తి యాగ",
+  "page": 44,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 121,
+  "old": "వుణ్యలోక",
+  "why": "పుణ్య",
+  "count": 1,
+  "new": "పుణ్యలోక",
+  "page": 44,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 123,
+  "old": "ఉప్పాయము",
+  "why": "ఉపాయము",
+  "count": 1,
+  "new": "ఉపాయము",
+  "page": 44,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 124,
+  "old": "కావాలయునో",
+  "why": "కావలయును",
+  "count": 1,
+  "new": "కావలయునో",
+  "page": 45,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 125,
+  "old": "ఈరెండు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ రెండు",
+  "page": 45,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 126,
+  "old": "గంగాదేవికి",
+  "why": "గంగాదేవిని చూచి",
+  "count": 1,
+  "new": "గంగాదేవిని",
+  "page": 45,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 126,
+  "old": "కొరినప్పుడు",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరినప్పుడు",
+  "page": 45,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 127,
+  "old": "పొగానే",
+  "why": "పోవు",
+  "count": 1,
+  "new": "పోగానే",
+  "page": 46,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 127,
+  "old": "నీకోరిక",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నీ కోరిక",
+  "page": 46,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 130,
+  "old": "వేసేను",
+  "why": "వేసెను",
+  "count": 1,
+  "new": "వేసెను",
+  "page": 47,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 132,
+  "old": "తర్పణములోదులుము",
+  "why": "ఒదులు",
+  "count": 1,
+  "new": "తర్పణములొదులుము",
+  "page": 47,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 132,
+  "old": "త్రిపధగా",
+  "why": "పథ (థ)",
+  "count": 1,
+  "new": "త్రిపథగా",
+  "page": 47,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 133,
+  "old": "భాగీరధి",
+  "why": "భగీరథ (థ)",
+  "count": 1,
+  "new": "భాగీరథి",
+  "page": 47,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 133,
+  "old": "దేవుడుసత్యలోకమునకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "దేవుడు సత్యలోకమునకు",
+  "page": 47,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 133,
+  "old": "విన్నవారువారి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "విన్నవారు వారి",
+  "page": 47,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 134,
+  "old": "త్రిపధగా",
+  "why": "పథ (థ)",
+  "count": 1,
+  "new": "త్రిపథగా",
+  "page": 48,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 134,
+  "old": "కార్య క్రములు",
+  "why": "మ తప్పింది",
+  "count": 1,
+  "new": "కార్యక్రమములు",
+  "page": 48,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 134,
+  "old": "విశ్వా మిత్ర",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్ర",
+  "page": 48,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 134,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 48,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 134,
+  "old": "విశ్వ మిత్ర",
+  "why": "విశ్వామిత్ర",
+  "count": 1,
+  "new": "విశ్వామిత్ర",
+  "page": 48,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 136,
+  "old": "మధనము",
+  "why": "మథనము (థ)",
+  "count": 1,
+  "new": "మథనము",
+  "page": 48,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 136,
+  "old": "హాలాహాలమును",
+  "why": "హాలాహలము",
+  "count": 1,
+  "new": "హాలాహలమును",
+  "page": 49,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 138,
+  "old": "ఉఛ్ఛై శ్రవము",
+  "why": "ఉచ్చైఃశ్రవము",
+  "count": 1,
+  "new": "ఉచ్చైఃశ్రవము",
+  "page": 50,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 140,
+  "old": "శుధ్ధురాలవై",
+  "why": "శుద్ధ",
+  "count": 1,
+  "new": "శుద్ధురాలవై",
+  "page": 50,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 140,
+  "old": "కలుగుని",
+  "why": "అని",
+  "count": 1,
+  "new": "కలుగునని",
+  "page": 50,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 142,
+  "old": "తలస్నానమాచమించి",
+  "why": "ఆచరించు",
+  "count": 1,
+  "new": "తలస్నానమాచరించి",
+  "page": 51,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 143,
+  "old": "గర్భస్ఠ",
+  "why": "గర్భస్థ (థ)",
+  "count": 1,
+  "new": "గర్భస్థ",
+  "page": 51,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 145,
+  "old": "పూజాలందు",
+  "why": "పూజలు",
+  "count": 1,
+  "new": "పూజలందు",
+  "page": 51,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 145,
+  "old": "గాకా",
+  "why": "గాక",
+  "count": 1,
+  "new": "గాక",
+  "page": 52,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 146,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 52,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 146,
+  "old": "విశ్వా మిత్రుని",
+  "why": "విడిపోయిన పదం",
+  "count": 2,
+  "new": "విశ్వామిత్రుని",
+  "page": 52,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 147,
+  "old": "యాశ్రమమునిర్మానుష్యముగా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "యాశ్రమము నిర్మానుష్యముగా",
+  "page": 52,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 148,
+  "old": "ఆహాల్యతో",
+  "why": "అహల్య",
+  "count": 1,
+  "new": "అహల్యతో",
+  "page": 52,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 148,
+  "old": "సహాస్రాక్షుడైన",
+  "why": "సహస్ర",
+  "count": 1,
+  "new": "సహస్రాక్షుడైన",
+  "page": 52,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 148,
+  "old": "ఆహల్యను",
+  "why": "అహల్య",
+  "count": 1,
+  "new": "అహల్యను",
+  "page": 52,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 148,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్ర",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 53,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 149,
+  "old": "గాననీ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "గాన నీ",
+  "page": 53,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 150,
+  "old": "పరిశుద్ధ్హురాల",
+  "why": "శుద్ధ",
+  "count": 1,
+  "new": "పరిశుద్ధురాల",
+  "page": 53,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 150,
+  "old": "వగదువు",
+  "why": "అగుదువు",
+  "count": 1,
+  "new": "వగుదువు",
+  "page": 53,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 150,
+  "old": "సత్కారములోనర్చిన",
+  "why": "ఒనర్చు",
+  "count": 1,
+  "new": "సత్కారములొనర్చిన",
+  "page": 53,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 150,
+  "old": "అహల్యయను",
+  "why": "అహల్యను",
+  "count": 1,
+  "new": "అహల్యను",
+  "page": 53,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 152,
+  "old": "మేషములువృషణములు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "మేషములు వృషణములు",
+  "page": 54,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 153,
+  "old": "వారని",
+  "why": "వారిని",
+  "count": 1,
+  "new": "వారిని",
+  "page": 54,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 164,
+  "old": "విపరీత ముగా",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విపరీతముగా",
+  "page": 55,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 164,
+  "old": "మనుష్యరూ పముతో",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "మనుష్యరూపముతో",
+  "page": 55,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 165,
+  "old": "వాస్త వము",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "వాస్తవము",
+  "page": 55,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 175,
+  "old": "కర్దమ",
+  "why": "అర్థము (థ)",
+  "count": 1,
+  "new": "కర్థమ",
+  "page": 56,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 180,
+  "old": "సత్తాప్ర కాశములు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "సత్తాప్రకాశములు",
+  "page": 57,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 180,
+  "old": "నేనెల్లప్పు డును",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "నేనెల్లప్పుడును",
+  "page": 57,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 190,
+  "old": "కర్మజన్యపాం చభౌతికశరీరము",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "కర్మజన్యపాంచభౌతికశరీరము",
+  "page": 58,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 205,
+  "old": "పూరోహితుడైన",
+  "why": "పురోహిత",
+  "count": 1,
+  "new": "పురోహితుడైన",
+  "page": 60,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 205,
+  "old": "విశ్వా మిత్రమహర్షి",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రమహర్షి",
+  "page": 60,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 206,
+  "old": "అహల్యశాపము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "అహల్య శాపము",
+  "page": 60,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 207,
+  "old": "కుషుడను",
+  "why": "కుశుడు (శ)",
+  "count": 1,
+  "new": "కుశుడను",
+  "page": 60,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 208,
+  "old": "అక్షౌహిణిసైన్యముతో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "అక్షౌహిణి సైన్యముతో",
+  "page": 61,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 209,
+  "old": "విశ్వా మిత్రునితో",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రునితో",
+  "page": 61,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 209,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 61,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 209,
+  "old": "విశ్వా మిత్రుని",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుని",
+  "page": 61,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 210,
+  "old": "కావలలేనో",
+  "why": "కావలెను",
+  "count": 1,
+  "new": "కావలెనో",
+  "page": 61,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 210,
+  "old": "అన్నీ విధాలా",
+  "why": "అన్ని",
+  "count": 1,
+  "new": "అన్ని విధాలా",
+  "page": 61,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 210,
+  "old": "లెహ్హ్య",
+  "why": "లేహ్య",
+  "count": 1,
+  "new": "లేహ్య",
+  "page": 61,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 212,
+  "old": "అన్నీ కార్యములకును",
+  "why": "అన్ని",
+  "count": 1,
+  "new": "అన్ని కార్యములకును",
+  "page": 62,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 212,
+  "old": "విశ్వా మిత్రునితో",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రునితో",
+  "page": 62,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 212,
+  "old": "కొరినంత",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరినంత",
+  "page": 62,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 214,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 62,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 214,
+  "old": "త్యజింతివని",
+  "why": "త్యజించితివి",
+  "count": 1,
+  "new": "త్యజించితివని",
+  "page": 63,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 216,
+  "old": "ఆయుద్ధముల",
+  "why": "ఆయుధము",
+  "count": 1,
+  "new": "ఆయుధముల",
+  "page": 63,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 217,
+  "old": "పాలనమనప్పగించి",
+  "why": "అప్పగించి",
+  "count": 1,
+  "new": "పాలనమప్పగించి",
+  "page": 63,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 218,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 219,
+  "old": "ఆకారణముగా",
+  "why": "అకారణము",
+  "count": 1,
+  "new": "అకారణముగా",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 219,
+  "old": "కావునీ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కావున ఈ",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 220,
+  "old": "అన్నీ అస్త్రములు",
+  "why": "అన్ని",
+  "count": 1,
+  "new": "అన్ని అస్త్రములు",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 220,
+  "old": "దివ్యాస్త్రములన్నీవమ్మై",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "దివ్యాస్త్రములన్నీ వమ్మై",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 220,
+  "old": "బహ్మ",
+  "why": "బ్రహ్మ",
+  "count": 1,
+  "new": "బ్రహ్మ",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 221,
+  "old": "వెళ్ళిఫల",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వెళ్ళి ఫల",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 221,
+  "old": "హావిష్యందుడు",
+  "why": "హవిష్యందుడు (పేరు)",
+  "count": 1,
+  "new": "హవిష్యందుడు",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 221,
+  "old": "ఆట్లాతడువెయ్యి",
+  "why": "అట్లు; కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "అట్లాతడు వెయ్యి",
+  "page": 65,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 221,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 64,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 221,
+  "old": "దేవుడుతన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "దేవుడు తన",
+  "page": 65,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 222,
+  "old": "స్వర్గములోకమునకు",
+  "why": "స్వర్గలోకము",
+  "count": 1,
+  "new": "స్వర్గలోకమునకు",
+  "page": 65,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 223,
+  "old": "వినమృడై",
+  "why": "వినమ్ర",
+  "count": 1,
+  "new": "వినమ్రుడై",
+  "page": 65,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 223,
+  "old": "వెడుకొనుచున్నాను",
+  "why": "వేడుకొను",
+  "count": 1,
+  "new": "వేడుకొనుచున్నాను",
+  "page": 65,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 223,
+  "old": "నాతోజరిపించ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నాతో జరిపించ",
+  "page": 66,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 224,
+  "old": "కృద్ధులై",
+  "why": "క్రుద్ధ",
+  "count": 1,
+  "new": "క్రుద్ధులై",
+  "page": 66,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 224,
+  "old": "యాశ్రమాంతరనకేల",
+  "why": "ఆశ్రమాంతరమునకు",
+  "count": 1,
+  "new": "యాశ్రమాంతరమునకేల",
+  "page": 66,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 225,
+  "old": "తిరస్కరిప",
+  "why": "ం తప్పింది",
+  "count": 1,
+  "new": "తిరస్కరింప",
+  "page": 66,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 225,
+  "old": "శుభమగా",
+  "why": "శుభమగు గాక",
+  "count": 1,
+  "new": "శుభమగు",
+  "page": 66,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 225,
+  "old": "గాకా",
+  "why": "గాక",
+  "count": 1,
+  "new": "గాక",
+  "page": 66,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 225,
+  "old": "మారునాటి",
+  "why": "మరునాడు",
+  "count": 1,
+  "new": "మరునాటి",
+  "page": 66,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 225,
+  "old": "విశ్వా మిత్రుని",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుని",
+  "page": 66,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 228,
+  "old": "హావిస్సును",
+  "why": "హవిస్సు",
+  "count": 1,
+  "new": "హవిస్సును",
+  "page": 67,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 228,
+  "old": "భజించుటకెట్లు",
+  "why": "భుజించు (తిను)",
+  "count": 1,
+  "new": "భుజించుటకెట్లు",
+  "page": 67,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 228,
+  "old": "నిష్టూరముగా",
+  "why": "నిష్ఠూర (ఠ)",
+  "count": 1,
+  "new": "నిష్ఠూరముగా",
+  "page": 67,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 229,
+  "old": "కరముగాసంచరించుచుందురు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కరముగా సంచరించుచుందురు",
+  "page": 67,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 230,
+  "old": "విశ్వా మిత్రుడిట్లనెను",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడిట్లనెను",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 230,
+  "old": "నొందునట్లుమనము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నొందునట్లు మనము",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 230,
+  "old": "జరిపింతంము",
+  "why": "జరిపింతము",
+  "count": 1,
+  "new": "జరిపింతము",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 231,
+  "old": "విశ్వ మిత్రుని",
+  "why": "విశ్వామిత్ర",
+  "count": 1,
+  "new": "విశ్వామిత్రుని",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 231,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 231,
+  "old": "కలిగించినచోమనను",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కలిగించినచో మనను",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 232,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 2,
+  "new": "విశ్వామిత్రుడు",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 232,
+  "old": "హవిర్భాగ్యములను",
+  "why": "హవిర్భాగము",
+  "count": 1,
+  "new": "హవిర్భాగములను",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 232,
+  "old": "త్రి శంకుతో",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "త్రిశంకుతో",
+  "page": 68,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 233,
+  "old": "విశ్వా మిత్రునితో",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రునితో",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 233,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 233,
+  "old": "సృజయింతును",
+  "why": "సృజించు",
+  "count": 1,
+  "new": "సృజింతును",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 233,
+  "old": "గాకా",
+  "why": "గాక",
+  "count": 1,
+  "new": "గాక",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 234,
+  "old": "విశ్వా మిత్రుని",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుని",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 234,
+  "old": "కొట్టు బడిన",
+  "why": "కొట్టబడిన",
+  "count": 1,
+  "new": "కొట్ట బడిన",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 235,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 2,
+  "new": "విశ్వామిత్రుడు",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 236,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 236,
+  "old": "నందునప్రత్యామ్నాయముగా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నందున ప్రత్యామ్నాయముగా",
+  "page": 69,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 237,
+  "old": "భ్రుగుతుంగ",
+  "why": "భృగు",
+  "count": 1,
+  "new": "భృగుతుంగ",
+  "page": 70,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 237,
+  "old": "నాచిన్న",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నా చిన్న",
+  "page": 70,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 238,
+  "old": "దండుల",
+  "why": "తల్లిదండ్రులు",
+  "count": 1,
+  "new": "దండ్రుల",
+  "page": 70,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 238,
+  "old": "శున శ్శేపుని",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "శునశ్శేపుని",
+  "page": 70,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 238,
+  "old": "తీర్థమని",
+  "why": "తీర్థమున విడిది",
+  "count": 1,
+  "new": "తీర్థమున",
+  "page": 70,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 239,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 239,
+  "old": "శున శ్శేపుని",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "శునశ్శేపుని",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 239,
+  "old": "శున శ్షేపునికి",
+  "why": "శునశ్శేపుడు",
+  "count": 1,
+  "new": "శునశ్శేపునికి",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 239,
+  "old": "శున శ్షేపునకు",
+  "why": "శునశ్శేపుడు",
+  "count": 1,
+  "new": "శునశ్శేపునకు",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 240,
+  "old": "విశ్వా మిత్రుని",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుని",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 241,
+  "old": "విశ్వా మిత్ర",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్ర",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 241,
+  "old": "గాకా",
+  "why": "గాక",
+  "count": 1,
+  "new": "గాక",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 242,
+  "old": "శున శ్షేపునకు",
+  "why": "శునశ్శేపుడు",
+  "count": 1,
+  "new": "శునశ్శేపునకు",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 242,
+  "old": "మనోరధము",
+  "why": "మనోరథ (థ)",
+  "count": 1,
+  "new": "మనోరథము",
+  "page": 71,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 242,
+  "old": "విశ్వా మిత్రుడతనికి",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడతనికి",
+  "page": 72,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 243,
+  "old": "శున శ్శేపుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "శునశ్శేపుడు",
+  "page": 72,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 243,
+  "old": "స్థుతించెను",
+  "why": "స్తుతి (త)",
+  "count": 1,
+  "new": "స్తుతించెను",
+  "page": 72,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 243,
+  "old": "శున శ్షేపునికి",
+  "why": "శునశ్శేపుడు",
+  "count": 1,
+  "new": "శునశ్శేపునికి",
+  "page": 72,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 243,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 72,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 246,
+  "old": "దశ",
+  "why": "ఉత్తర దిశ",
+  "count": 1,
+  "new": "దిశ",
+  "page": 73,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 247,
+  "old": "మహర్శిత్వమును",
+  "why": "మహర్షి (ష)",
+  "count": 1,
+  "new": "మహర్షిత్వమును",
+  "page": 73,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 247,
+  "old": "మహర్శివైతివని",
+  "why": "మహర్షి (ష)",
+  "count": 1,
+  "new": "మహర్షివైతివని",
+  "page": 73,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 247,
+  "old": "మహర్శిత్వము",
+  "why": "మహర్షి (ష)",
+  "count": 1,
+  "new": "మహర్షిత్వము",
+  "page": 73,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 248,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 73,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 248,
+  "old": "తపొ",
+  "why": "తపో",
+  "count": 1,
+  "new": "తపో",
+  "page": 73,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 249,
+  "old": "మన్మధుడు",
+  "why": "మన్మథ (థ)",
+  "count": 1,
+  "new": "మన్మథుడు",
+  "page": 74,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 250,
+  "old": "మన్మధుడు",
+  "why": "మన్మథ (థ)",
+  "count": 1,
+  "new": "మన్మథుడు",
+  "page": 74,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 250,
+  "old": "కొపమునకు",
+  "why": "కోపము",
+  "count": 1,
+  "new": "కోపమునకు",
+  "page": 74,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 250,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 74,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 251,
+  "old": "ఆనంతరము",
+  "why": "అనంతరము",
+  "count": 1,
+  "new": "అనంతరము",
+  "page": 74,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 252,
+  "old": "వేశ",
+  "why": "వేషధారి (ష)",
+  "count": 1,
+  "new": "వేష",
+  "page": 75,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 252,
+  "old": "బ్రహ్మణ",
+  "why": "బ్రాహ్మణ",
+  "count": 1,
+  "new": "బ్రాహ్మణ",
+  "page": 75,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 252,
+  "old": "వేశం",
+  "why": "వేషం (ష)",
+  "count": 1,
+  "new": "వేషం",
+  "page": 75,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 252,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 75,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 252,
+  "old": "కొరిరి",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరిరి",
+  "page": 75,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 253,
+  "old": "గాకా",
+  "why": "గాక",
+  "count": 1,
+  "new": "గాక",
+  "page": 75,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 256,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 76,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 256,
+  "old": "నీవద్ద",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నీ వద్ద",
+  "page": 76,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 256,
+  "old": "తనవద్ద",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "తన వద్ద",
+  "page": 76,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 257,
+  "old": "ఈశ్వరునితమ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈశ్వరుని తమ",
+  "page": 76,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 257,
+  "old": "మాగృహములో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "మా గృహములో",
+  "page": 76,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 258,
+  "old": "ఇవ్వవలేనని",
+  "why": "వలెను",
+  "count": 1,
+  "new": "ఇవ్వవలెనని",
+  "page": 77,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 258,
+  "old": "ధనస్సును",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సును",
+  "page": 77,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 260,
+  "old": "ధనస్సును",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సును",
+  "page": 77,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 261,
+  "old": "పురుషులుధనస్సు",
+  "why": "ధనుస్సు; కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "పురుషులు ధనుస్సు",
+  "page": 78,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 261,
+  "old": "విశ్వా మిత్రునికి",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రునికి",
+  "page": 78,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 262,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 78,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 262,
+  "old": "ధనస్సు",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సు",
+  "page": 78,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 263,
+  "old": "చేసిననా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "చేసిన నా",
+  "page": 78,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 263,
+  "old": "మహర్షీనీ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "మహర్షీ నీ",
+  "page": 78,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 264,
+  "old": "మారాజు",
+  "why": "మహారాజు",
+  "count": 1,
+  "new": "మహారాజు",
+  "page": 78,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 264,
+  "old": "ద్వారా పాలకులతో",
+  "why": "ద్వారపాలకులు",
+  "count": 1,
+  "new": "ద్వార పాలకులతో",
+  "page": 78,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 268,
+  "old": "మారునాటి",
+  "why": "మరునాడు",
+  "count": 1,
+  "new": "మరునాటి",
+  "page": 79,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 268,
+  "old": "దశరాధ",
+  "why": "దశరథ",
+  "count": 1,
+  "new": "దశరథ",
+  "page": 79,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 270,
+  "old": "మారునాటి",
+  "why": "మరునాడు",
+  "count": 1,
+  "new": "మరునాటి",
+  "page": 80,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 271,
+  "old": "ఇక్ష్వాకు డు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "ఇక్ష్వాకుడు",
+  "page": 80,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 271,
+  "old": "ఆసితుడను",
+  "why": "అసితుడు",
+  "count": 1,
+  "new": "అసితుడను",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 272,
+  "old": "యనునామే",
+  "why": "ఆమె",
+  "count": 1,
+  "new": "యనునామె",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 272,
+  "old": "వాడైసగరుడను",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వాడై సగరుడను",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 273,
+  "old": "వలననరా",
+  "why": "నర మాంస; కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వలన నర",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 273,
+  "old": "శపించుటకైగ్రహించిన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "శపించుటకై గ్రహించిన",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 273,
+  "old": "ఆగ్నివర్ణునకు",
+  "why": "అగ్నివర్ణుడు",
+  "count": 1,
+  "new": "అగ్నివర్ణునకు",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 273,
+  "old": "శ్రీఘ్రగుడు",
+  "why": "శీఘ్రగుడు",
+  "count": 1,
+  "new": "శీఘ్రగుడు",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 273,
+  "old": "శ్రీఘ్రగునకు",
+  "why": "శీఘ్రగుడు",
+  "count": 1,
+  "new": "శీఘ్రగునకు",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 273,
+  "old": "మరువునకుప్రశుశ్రువుడు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "మరువునకు ప్రశుశ్రువుడు",
+  "page": 81,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 274,
+  "old": "వసిష్ఠుడిట్లుచెప్పగానే",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వసిష్ఠుడిట్లు చెప్పగానే",
+  "page": 82,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 274,
+  "old": "రాజువంశము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "రాజు వంశము",
+  "page": 82,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 275,
+  "old": "మహాధ్రకునికి",
+  "why": "మహీధ్రకుడు (పేరు ముందు వాక్యంలో)",
+  "count": 1,
+  "new": "మహీధ్రకునికి",
+  "page": 82,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 276,
+  "old": "సాకాశ్య",
+  "why": "సాంకాశ్య (పేరు)",
+  "count": 1,
+  "new": "సాంకాశ్య",
+  "page": 82,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 278,
+  "old": "కానీ",
+  "why": "నలవి కాని",
+  "count": 1,
+  "new": "కాని",
+  "page": 83,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 278,
+  "old": "విశ్వా మిత్రుని",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుని",
+  "page": 83,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 280,
+  "old": "శృత",
+  "why": "శ్రుతకీర్తి",
+  "count": 1,
+  "new": "శ్రుత",
+  "page": 84,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 281,
+  "old": "రాజ్యపుత్రికల",
+  "why": "రాజపుత్రిక",
+  "count": 1,
+  "new": "రాజపుత్రికల",
+  "page": 84,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 282,
+  "old": "వారులను",
+  "why": "వధూవరులు",
+  "count": 1,
+  "new": "వరులను",
+  "page": 85,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 282,
+  "old": "మాహా",
+  "why": "మహా",
+  "count": 1,
+  "new": "మహా",
+  "page": 85,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 283,
+  "old": "అప్రదక్షినుగా",
+  "why": "అప్రదక్షిణము (ణ)",
+  "count": 1,
+  "new": "అప్రదక్షిణముగా",
+  "page": 85,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 283,
+  "old": "తిరిగుట",
+  "why": "తిరుగు",
+  "count": 1,
+  "new": "తిరుగుట",
+  "page": 85,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 283,
+  "old": "కానీతుదకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కానీ తుదకు",
+  "page": 85,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 283,
+  "old": "దశరథినితో",
+  "why": "దశరథుడు",
+  "count": 1,
+  "new": "దశరథునితో",
+  "page": 85,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 284,
+  "old": "ధనస్సును",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సును",
+  "page": 85,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 285,
+  "old": "ధనస్సు",
+  "why": "ధనుస్సు",
+  "count": 2,
+  "new": "ధనుస్సు",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 285,
+  "old": "ధనస్సును",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సును",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 285,
+  "old": "ధనస్సులు",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సులు",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 285,
+  "old": "వెడుకొన్ననూ",
+  "why": "వేడుకొను",
+  "count": 1,
+  "new": "వేడుకొన్ననూ",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 286,
+  "old": "ఘోరవమైన",
+  "why": "ఘోరమైన",
+  "count": 1,
+  "new": "ఘోరమైన",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 286,
+  "old": "ధనస్సును",
+  "why": "ధనుస్సు",
+  "count": 2,
+  "new": "ధనుస్సును",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 286,
+  "old": "అధికుదని",
+  "why": "అధికుడు",
+  "count": 1,
+  "new": "అధికుడని",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 287,
+  "old": "ధనస్సును",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సును",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 287,
+  "old": "వంశయజుడైన",
+  "why": "వంశజుడు",
+  "count": 1,
+  "new": "వంశజుడైన",
+  "page": 86,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 288,
+  "old": "కార్తా వీర్యార్జనుని",
+  "why": "కార్తవీర్యార్జునుడు",
+  "count": 1,
+  "new": "కార్త వీర్యార్జునుని",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 288,
+  "old": "ధనస్సును",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సును",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 288,
+  "old": "ధనస్సు",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సు",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 289,
+  "old": "గానినా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "గాని నా",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 289,
+  "old": "జేయుమందువాతెలుపుమని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "జేయుమందువా తెలుపుమని",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 290,
+  "old": "భూమీనంతయు",
+  "why": "భూమిని",
+  "count": 1,
+  "new": "భూమినంతయు",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 290,
+  "old": "ఆయను",
+  "why": "ఆయన",
+  "count": 1,
+  "new": "ఆయన",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 290,
+  "old": "నన్నుతనకిచ్చిన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నన్ను తనకిచ్చిన",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 290,
+  "old": "విష్ణువువనినేనెరిగితిని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "విష్ణువువని నేనెరిగితిని",
+  "page": 87,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 291,
+  "old": "నశింపజేసేను",
+  "why": "చేసెను",
+  "count": 1,
+  "new": "నశింపజేసెను",
+  "page": 88,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 291,
+  "old": "గిరికివెళ్ళి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "గిరికి వెళ్ళి",
+  "page": 88,
+  "version": "v5"
+ },
+ {
+  "part": "01-bala-kanda",
+  "para": 292,
+  "old": "వసిష్ఠునకి",
+  "why": "నకు",
+  "count": 1,
+  "new": "వసిష్ఠునకు",
+  "page": 88,
+  "version": "v5"
  }
 ]

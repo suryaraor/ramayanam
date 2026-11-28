@@ -9,7 +9,7 @@
  *
  * Bump VERSION whenever a shell file changes so readers pick up the update.
  */
-const VERSION = 'r12';
+const VERSION = 'r13';
 const SHELL = `ram-shell-${VERSION}`;
 const RUNTIME = 'ram-runtime';
 const ISSUES = 'ram-parts';
