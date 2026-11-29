@@ -6376,7 +6376,7 @@
   "why": "అర్థ (థ)",
   "count": 1,
   "new": "సమర్థులైన",
-  "page": 54,
+  "page": 53,
   "version": "v1"
  },
  {
@@ -6416,7 +6416,7 @@
   "why": "రథ (థ)",
   "count": 2,
   "new": "రథ",
-  "page": 54,
+  "page": 55,
   "version": "v1"
  },
  {
@@ -6426,7 +6426,7 @@
   "why": "సారథి (థ)",
   "count": 1,
   "new": "సారథి",
-  "page": 54,
+  "page": 55,
   "version": "v1"
  },
  {
@@ -6596,7 +6596,7 @@
   "why": "రథ (థ)",
   "count": 1,
   "new": "రథమును",
-  "page": 80,
+  "page": 81,
   "version": "v1"
  },
  {
@@ -9496,7 +9496,7 @@
   "new": "కాపలానున్న త్రిజట",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 50,
+  "page": 49,
   "version": "v2"
  },
  {
@@ -9506,7 +9506,7 @@
   "new": "ఎన్నో అమోఘమైన",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 50,
+  "page": 49,
   "version": "v2"
  },
  {
@@ -20158,5 +20158,2175 @@
   "new": "మణిశిలపై",
   "page": 164,
   "version": "v8"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 1,
+  "old": "మారెవరికీ",
+  "why": "మరెవరికీ",
+  "count": 1,
+  "new": "మరెవరికీ",
+  "page": 2,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 1,
+  "old": "దాటాడమే",
+  "why": "దాటడం",
+  "count": 1,
+  "new": "దాటడమే",
+  "page": 2,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 2,
+  "old": "సముద్రాన్నితలచినంత",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "సముద్రాన్ని తలచినంత",
+  "page": 2,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 3,
+  "old": "కానీ",
+  "why": "సాధ్యము కాని",
+  "count": 1,
+  "new": "కాని",
+  "page": 3,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 3,
+  "old": "కావాలెను",
+  "why": "కావలెను",
+  "count": 1,
+  "new": "కావలెను",
+  "page": 3,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 5,
+  "old": "ఆగాధములైన",
+  "why": "అగాధము",
+  "count": 1,
+  "new": "అగాధములైన",
+  "page": 4,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 5,
+  "old": "అన్నీ",
+  "why": "అన్ని వైపుల",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 4,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 5,
+  "old": "మోసళ్ళతో",
+  "why": "మొసలి",
+  "count": 1,
+  "new": "మొసళ్ళతో",
+  "page": 4,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 6,
+  "old": "భుజాములపై",
+  "why": "భుజము",
+  "count": 1,
+  "new": "భుజములపై",
+  "page": 5,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 7,
+  "old": "అన్నీ",
+  "why": "అన్ని శుభ సూచనలు",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 5,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 7,
+  "old": "కాపడవలెనని",
+  "why": "కాపాడు",
+  "count": 1,
+  "new": "కాపాడవలెనని",
+  "page": 5,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 8,
+  "old": "కానీ",
+  "why": "శక్యము కాని",
+  "count": 1,
+  "new": "కాని",
+  "page": 6,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 10,
+  "old": "వజ్రదంశ్ట్రుడనే",
+  "why": "దంష్ట్ర (ష)",
+  "count": 1,
+  "new": "వజ్రదంష్ట్రుడనే",
+  "page": 7,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 10,
+  "old": "చేరాయాలి",
+  "why": "చేరాలి",
+  "count": 1,
+  "new": "చేరాలి",
+  "page": 7,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 11,
+  "old": "విరూపాక్షడు",
+  "why": "అక్షుడు",
+  "count": 1,
+  "new": "విరూపాక్షుడు",
+  "page": 7,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 11,
+  "old": "పార్శ్వడు",
+  "why": "పార్శ్వుడు",
+  "count": 1,
+  "new": "పార్శ్వుడు",
+  "page": 7,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 15,
+  "old": "ప్రహాస్తాది",
+  "why": "ప్రహస్తుడు",
+  "count": 1,
+  "new": "ప్రహస్తాది",
+  "page": 9,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 15,
+  "old": "పోజాలాడు",
+  "why": "జాలడు",
+  "count": 1,
+  "new": "పోజాలడు",
+  "page": 10,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 15,
+  "old": "వేసేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "వేసెను",
+  "page": 10,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 17,
+  "old": "అజ్ఞా పించెను",
+  "why": "ఆజ్ఞాపించు",
+  "count": 1,
+  "new": "ఆజ్ఞాపించెను",
+  "page": 10,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 22,
+  "old": "నీకోక",
+  "why": "ఒక",
+  "count": 1,
+  "new": "నీకొక",
+  "page": 12,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 22,
+  "old": "నున్నదురవస్థతో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నున్న దురవస్థతో",
+  "page": 12,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 24,
+  "old": "పార్శ్వని",
+  "why": "పార్శ్వుడు",
+  "count": 1,
+  "new": "పార్శ్వుని",
+  "page": 13,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 24,
+  "old": "ఆకంపనుడు",
+  "why": "అకంపనుడు",
+  "count": 1,
+  "new": "అకంపనుడు",
+  "page": 13,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 29,
+  "old": "ఉప్పాయము",
+  "why": "ఉపాయము",
+  "count": 1,
+  "new": "ఉపాయము",
+  "page": 15,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 29,
+  "old": "వద్ధ",
+  "why": "వద్ద",
+  "count": 1,
+  "new": "వద్ద",
+  "page": 15,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 31,
+  "old": "తీక్షణములైన",
+  "why": "తీక్ష్ణము",
+  "count": 1,
+  "new": "తీక్ష్ణములైన",
+  "page": 16,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 33,
+  "old": "అడ్డుకొనేదరో",
+  "why": "ఎదరు",
+  "count": 1,
+  "new": "అడ్డుకొనెదరో",
+  "page": 17,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 33,
+  "old": "చించిస్తూ",
+  "why": "చింతించు",
+  "count": 1,
+  "new": "చింతిస్తూ",
+  "page": 17,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 39,
+  "old": "రాజ్యాభిలాశతో",
+  "why": "అభిలాష (ష)",
+  "count": 1,
+  "new": "రాజ్యాభిలాషతో",
+  "page": 19,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 41,
+  "old": "కొరిననూ",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరిననూ",
+  "page": 20,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 41,
+  "old": "గాధ",
+  "why": "గాథ (థ)",
+  "count": 1,
+  "new": "గాథ",
+  "page": 20,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 42,
+  "old": "చేసేదను",
+  "why": "చేసెదను",
+  "count": 1,
+  "new": "చేసెదను",
+  "page": 21,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 43,
+  "old": "ఆమోఘమైన",
+  "why": "అమోఘము",
+  "count": 1,
+  "new": "అమోఘమైన",
+  "page": 21,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 43,
+  "old": "బాలశాలులు",
+  "why": "బలశాలి",
+  "count": 1,
+  "new": "బలశాలులు",
+  "page": 21,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 47,
+  "old": "ఈవానరులు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ వానరులు",
+  "page": 24,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 47,
+  "old": "అబిప్రాయమును",
+  "why": "అభిప్రాయము (భ)",
+  "count": 1,
+  "new": "అభిప్రాయమును",
+  "page": 24,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 48,
+  "old": "వేసేదను",
+  "why": "వేసెదను",
+  "count": 1,
+  "new": "వేసెదను",
+  "page": 24,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 48,
+  "old": "పాతళం",
+  "why": "పాతాళము",
+  "count": 1,
+  "new": "పాతాళం",
+  "page": 24,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 49,
+  "old": "ఆక్రోషిస్తూ",
+  "why": "ఆక్రోశము (శ)",
+  "count": 1,
+  "new": "ఆక్రోశిస్తూ",
+  "page": 25,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 50,
+  "old": "ధనస్సును",
+  "why": "ధనుస్సు",
+  "count": 1,
+  "new": "ధనుస్సును",
+  "page": 25,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 51,
+  "old": "జేసేదను",
+  "why": "చేసెదను",
+  "count": 1,
+  "new": "జేసెదను",
+  "page": 25,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 51,
+  "old": "తగ్గ్గెను",
+  "why": "అదనపు గ్గ",
+  "count": 1,
+  "new": "తగ్గెను",
+  "page": 26,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 52,
+  "old": "స్వభావములమేరకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "స్వభావముల మేరకు",
+  "page": 26,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 53,
+  "old": "తెలుపని",
+  "why": "తెలుపుము అని",
+  "count": 1,
+  "new": "తెలుపుమని",
+  "page": 26,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 54,
+  "old": "అన్నీ",
+  "why": "అన్ని శుభ లక్షణములు",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 27,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 57,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 28,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 58,
+  "old": "సమూహముచేయు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "సమూహము చేయు",
+  "page": 28,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 59,
+  "old": "సేనపతి",
+  "why": "సేనాపతి",
+  "count": 1,
+  "new": "సేనాపతి",
+  "page": 29,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 62,
+  "old": "వేశంతో",
+  "why": "వేషము (ష)",
+  "count": 1,
+  "new": "వేషంతో",
+  "page": 30,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 63,
+  "old": "వెళ్లీ",
+  "why": "వెళ్లి",
+  "count": 1,
+  "new": "వెళ్లి",
+  "page": 31,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 63,
+  "old": "విషాదీకరించమని",
+  "why": "విశదము",
+  "count": 1,
+  "new": "విశదీకరించమని",
+  "page": 31,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 65,
+  "old": "పరాక్రమెట్టిదో",
+  "why": "పరాక్రమము",
+  "count": 1,
+  "new": "పరాక్రమమెట్టిదో",
+  "page": 32,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 66,
+  "old": "కుముడుదనే",
+  "why": "కుముదుడు",
+  "count": 1,
+  "new": "కుముదుడనే",
+  "page": 32,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 67,
+  "old": "ఆసురులతో",
+  "why": "అసురులు",
+  "count": 1,
+  "new": "అసురులతో",
+  "page": 33,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 68,
+  "old": "ప్రమాధి",
+  "why": "ప్రమాథి (థ)",
+  "count": 1,
+  "new": "ప్రమాథి",
+  "page": 33,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 68,
+  "old": "ఊశీర",
+  "why": "ఉశీరబీజ పర్వతం",
+  "count": 1,
+  "new": "ఉశీర",
+  "page": 33,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 68,
+  "old": "కొండముచ్చుయోధుల",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కొండముచ్చు యోధుల",
+  "page": 33,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 71,
+  "old": "నిషితముగా",
+  "why": "నిశితము (శ)",
+  "count": 1,
+  "new": "నిశితముగా",
+  "page": 35,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 72,
+  "old": "దురాగతనికి",
+  "why": "దురాగతము",
+  "count": 1,
+  "new": "దురాగతానికి",
+  "page": 35,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 73,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 35,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 73,
+  "old": "అన్నీ",
+  "why": "అన్ని విషయములు",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 35,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 74,
+  "old": "శార్ధూ లుడను",
+  "why": "శార్దూలుడు",
+  "count": 1,
+  "new": "శార్దూలుడను",
+  "page": 35,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 74,
+  "old": "వేశమున",
+  "why": "వేషము (ష)",
+  "count": 1,
+  "new": "వేషమున",
+  "page": 35,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 74,
+  "old": "చెరిరి",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరిరి",
+  "page": 36,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 75,
+  "old": "శార్ధూ లుదు",
+  "why": "శార్దూలుడు",
+  "count": 1,
+  "new": "శార్దూలుడు",
+  "page": 36,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 75,
+  "old": "గరుడు",
+  "why": "గరుడ వ్యూహము",
+  "count": 1,
+  "new": "గరుడ",
+  "page": 36,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 75,
+  "old": "దండెట్టుటకు",
+  "why": "దండెత్తు",
+  "count": 1,
+  "new": "దండెత్తుటకు",
+  "page": 36,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 77,
+  "old": "ఇతడోక్కడే",
+  "why": "ఒక్కడు",
+  "count": 1,
+  "new": "ఇతడొక్కడే",
+  "page": 37,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 78,
+  "old": "విద్యుజ్జహ్వుని",
+  "why": "జిహ్వ",
+  "count": 1,
+  "new": "విద్యుజ్జిహ్వుని",
+  "page": 37,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 79,
+  "old": "యెడ్చెను",
+  "why": "ఏడ్చు",
+  "count": 1,
+  "new": "యేడ్చెను",
+  "page": 38,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 79,
+  "old": "మాయమాయను",
+  "why": "ఆయెను",
+  "count": 1,
+  "new": "మాయమాయెను",
+  "page": 38,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 80,
+  "old": "కపీవీరులు",
+  "why": "కపి",
+  "count": 1,
+  "new": "కపివీరులు",
+  "page": 38,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 80,
+  "old": "కోలాహాలము",
+  "why": "కోలాహలము",
+  "count": 1,
+  "new": "కోలాహలము",
+  "page": 38,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 85,
+  "old": "మాతృడే",
+  "why": "మానవ మాత్రుడు",
+  "count": 1,
+  "new": "మాత్రుడే",
+  "page": 40,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 85,
+  "old": "దాపరించినప్పుడు",
+  "why": "దాపురించు",
+  "count": 1,
+  "new": "దాపురించినప్పుడు",
+  "page": 40,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 85,
+  "old": "నీమొత్తం",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నీ మొత్తం",
+  "page": 40,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 85,
+  "old": "నిష్టూరముగా",
+  "why": "నిష్ఠూరము (ఠ)",
+  "count": 1,
+  "new": "నిష్ఠూరముగా",
+  "page": 40,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 86,
+  "old": "వెళ్లీ",
+  "why": "వెళ్లి",
+  "count": 1,
+  "new": "వెళ్లి",
+  "page": 41,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 87,
+  "old": "తిలకిస్తూసంభాషించుచుండిరి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "తిలకిస్తూ సంభాషించుచుండిరి",
+  "page": 41,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 88,
+  "old": "ఊదుటున",
+  "why": "ఉదుటు",
+  "count": 1,
+  "new": "ఉదుటున",
+  "page": 42,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 88,
+  "old": "జగన్నాధుడైన",
+  "why": "నాథుడు (థ)",
+  "count": 1,
+  "new": "జగన్నాథుడైన",
+  "page": 42,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 88,
+  "old": "హటాత్తుగా",
+  "why": "హఠాత్తు (ఠ)",
+  "count": 1,
+  "new": "హఠాత్తుగా",
+  "page": 42,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 89,
+  "old": "మయోపాయముతో",
+  "why": "మాయ + ఉపాయము",
+  "count": 1,
+  "new": "మాయోపాయముతో",
+  "page": 42,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 92,
+  "old": "ప్రమాధులతో",
+  "why": "ప్రమాథి (థ)",
+  "count": 1,
+  "new": "ప్రమాథులతో",
+  "page": 43,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 94,
+  "old": "నెలపైకి",
+  "why": "నేల",
+  "count": 1,
+  "new": "నేలపైకి",
+  "page": 44,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 95,
+  "old": "అని",
+  "why": "అన్ని దిక్కుల",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 44,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 95,
+  "old": "దుఃఖిస్తూన్నదని",
+  "why": "దుఃఖిస్తున్నది",
+  "count": 1,
+  "new": "దుఃఖిస్తున్నదని",
+  "page": 45,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 96,
+  "old": "అన్నీ",
+  "why": "అన్ని వైపుల",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 45,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 97,
+  "old": "ముట్టడించేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "ముట్టడించెను",
+  "page": 45,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 99,
+  "old": "అ",
+  "why": "ఆ నాలుగు",
+  "count": 1,
+  "new": "ఆ",
+  "page": 46,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 99,
+  "old": "జరుగెను",
+  "why": "జరిగెను",
+  "count": 1,
+  "new": "జరిగెను",
+  "page": 46,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 100,
+  "old": "కద్గమించిరి",
+  "why": "ఉద్గమించు",
+  "count": 1,
+  "new": "కుద్గమించిరి",
+  "page": 47,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 101,
+  "old": "ఆమోఘమైన",
+  "why": "అమోఘము",
+  "count": 1,
+  "new": "అమోఘమైన",
+  "page": 48,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 103,
+  "old": "మూర్చలో",
+  "why": "మూర్ఛ (ఛ)",
+  "count": 1,
+  "new": "మూర్ఛలో",
+  "page": 48,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 103,
+  "old": "పలికేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "పలికెను",
+  "page": 48,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 104,
+  "old": "నాగస్త్రములతో",
+  "why": "నాగ + అస్త్రము",
+  "count": 1,
+  "new": "నాగాస్త్రములతో",
+  "page": 49,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 105,
+  "old": "అజ్ఞాపించెను",
+  "why": "ఆజ్ఞ",
+  "count": 1,
+  "new": "ఆజ్ఞాపించెను",
+  "page": 49,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 106,
+  "old": "వెళ్లీ",
+  "why": "వెళ్లి",
+  "count": 1,
+  "new": "వెళ్లి",
+  "page": 49,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 106,
+  "old": "మూర్చలో",
+  "why": "మూర్ఛ (ఛ)",
+  "count": 1,
+  "new": "మూర్ఛలో",
+  "page": 50,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 106,
+  "old": "దుఖించెను",
+  "why": "దుఃఖము",
+  "count": 1,
+  "new": "దుఃఖించెను",
+  "page": 50,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 106,
+  "old": "దీనావస్తలో",
+  "why": "అవస్థ (థ)",
+  "count": 1,
+  "new": "దీనావస్థలో",
+  "page": 49,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 109,
+  "old": "బంధీ",
+  "why": "బందీ",
+  "count": 1,
+  "new": "బందీ",
+  "page": 51,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 109,
+  "old": "వీరులం దరు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "వీరులందరు",
+  "page": 51,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 111,
+  "old": "పలికేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "పలికెను",
+  "page": 52,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 111,
+  "old": "తెరుకొనగానే",
+  "why": "తేరుకొను",
+  "count": 1,
+  "new": "తేరుకొనగానే",
+  "page": 52,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 112,
+  "old": "నానివాసమునకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నా నివాసమునకు",
+  "page": 53,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 113,
+  "old": "ద్వారా",
+  "why": "పశ్చిమ ద్వార దిశగా",
+  "count": 1,
+  "new": "ద్వార",
+  "page": 53,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 114,
+  "old": "వేసేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 2,
+  "new": "వేసెను",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 115,
+  "old": "దంశ్ట్రు డను",
+  "why": "దంష్ట్ర (ష)",
+  "count": 1,
+  "new": "దంష్ట్రుడను",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 115,
+  "old": "దంశ్ట్రునికి",
+  "why": "దంష్ట్ర (ష)",
+  "count": 1,
+  "new": "దంష్ట్రునికి",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 115,
+  "old": "దంశ్ట్రుని",
+  "why": "దంష్ట్ర (ష)",
+  "count": 1,
+  "new": "దంష్ట్రుని",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 115,
+  "old": "దం శ్ట్రుని",
+  "why": "దంష్ట్ర (ష)",
+  "count": 1,
+  "new": "దంష్ట్రుని",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 115,
+  "old": "క్కొని",
+  "why": "లా అక్షరం పోయింది",
+  "count": 1,
+  "new": "లాక్కొని",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 115,
+  "old": "చం పెను",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "చంపెను",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 116,
+  "old": "వజ్రదంశ్ట్రుడు",
+  "why": "దంష్ట్ర (ష)",
+  "count": 1,
+  "new": "వజ్రదంష్ట్రుడు",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 116,
+  "old": "తృంచివేసేను",
+  "why": "త్రుంచు",
+  "count": 1,
+  "new": "త్రుంచివేసెను",
+  "page": 55,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 117,
+  "old": "మీకోరకై",
+  "why": "కొరకు",
+  "count": 1,
+  "new": "మీకొరకై",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 117,
+  "old": "అజ్ఞాపించెను",
+  "why": "ఆజ్ఞ",
+  "count": 1,
+  "new": "ఆజ్ఞాపించెను",
+  "page": 54,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 118,
+  "old": "పూజిచే",
+  "why": "పూజ",
+  "count": 1,
+  "new": "పూజచే",
+  "page": 55,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 119,
+  "old": "శీలతో",
+  "why": "శిల",
+  "count": 1,
+  "new": "శిలతో",
+  "page": 56,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 120,
+  "old": "నీహతుడైన",
+  "why": "నిహతుడు",
+  "count": 1,
+  "new": "నిహతుడైన",
+  "page": 56,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 121,
+  "old": "వీరులేవరు",
+  "why": "ఎవరు",
+  "count": 1,
+  "new": "వీరులెవరు",
+  "page": 57,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 122,
+  "old": "వేసేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "వేసెను",
+  "page": 57,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 122,
+  "old": "వజ్రాయుద్ధము",
+  "why": "ఆయుధము",
+  "count": 1,
+  "new": "వజ్రాయుధము",
+  "page": 58,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 122,
+  "old": "ఆయుద్ధముతో",
+  "why": "ఆయుధము",
+  "count": 1,
+  "new": "ఆయుధముతో",
+  "page": 58,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 124,
+  "old": "ఒడిపోయెనను",
+  "why": "ఓడు",
+  "count": 1,
+  "new": "ఓడిపోయెనను",
+  "page": 58,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 124,
+  "old": "పలికేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "పలికెను",
+  "page": 58,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 124,
+  "old": "నిలతొక్కుకొని",
+  "why": "నిలదొక్కుకొను",
+  "count": 1,
+  "new": "నిలదొక్కుకొని",
+  "page": 58,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 127,
+  "old": "చిత్తు డయ్యెను",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "చిత్తుడయ్యెను",
+  "page": 60,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 129,
+  "old": "ఆమోఘమైన",
+  "why": "అమోఘము",
+  "count": 1,
+  "new": "అమోఘమైన",
+  "page": 61,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 130,
+  "old": "ఒడిపోతిని",
+  "why": "ఓడు",
+  "count": 1,
+  "new": "ఓడిపోతిని",
+  "page": 62,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 133,
+  "old": "చలింపజేసేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "చలింపజేసెను",
+  "page": 63,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 134,
+  "old": "స్ట్రీపై",
+  "why": "స్త్రీ",
+  "count": 1,
+  "new": "స్త్రీపై",
+  "page": 63,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 134,
+  "old": "బాలాత్కారముగా",
+  "why": "బలాత్కారము",
+  "count": 1,
+  "new": "బలాత్కారముగా",
+  "page": 63,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 135,
+  "old": "మేల్కోలుపుడు",
+  "why": "మేల్కొలుపు",
+  "count": 1,
+  "new": "మేల్కొలుపుడు",
+  "page": 63,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 136,
+  "old": "ఆయుద్ధములతో",
+  "why": "ఆయుధము",
+  "count": 1,
+  "new": "ఆయుధములతో",
+  "page": 64,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 136,
+  "old": "మెల్కొనెను",
+  "why": "మేల్కొను",
+  "count": 1,
+  "new": "మేల్కొనెను",
+  "page": 64,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 136,
+  "old": "రాసులను",
+  "why": "రాశి (శ)",
+  "count": 1,
+  "new": "రాశులను",
+  "page": 64,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 138,
+  "old": "సాగారి",
+  "why": "సాగిరి",
+  "count": 1,
+  "new": "సాగిరి",
+  "page": 65,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 138,
+  "old": "వీరులయిరీ",
+  "why": "అయిరి",
+  "count": 1,
+  "new": "వీరులయిరి",
+  "page": 65,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 139,
+  "old": "వజ్రాయుద్ధము",
+  "why": "ఆయుధము",
+  "count": 1,
+  "new": "వజ్రాయుధము",
+  "page": 65,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 139,
+  "old": "అన్నీ",
+  "why": "అన్ని ద్వారములు",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 65,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 139,
+  "old": "కపీ",
+  "why": "కపి వీరులు",
+  "count": 1,
+  "new": "కపి",
+  "page": 65,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 139,
+  "old": "నుందునట్లు",
+  "why": "ఉండు",
+  "count": 1,
+  "new": "నుండునట్లు",
+  "page": 65,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 140,
+  "old": "అంతఃపురమనకు",
+  "why": "-మునకు",
+  "count": 1,
+  "new": "అంతఃపురమునకు",
+  "page": 65,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 142,
+  "old": "తీసుకొన్నలోపభూయిష్టమైన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "తీసుకొన్న లోపభూయిష్టమైన",
+  "page": 66,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 143,
+  "old": "హత్యమార్చెదను",
+  "why": "హతమార్చు",
+  "count": 1,
+  "new": "హతమార్చెదను",
+  "page": 67,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 144,
+  "old": "రామలక్ష్మణునులను",
+  "why": "అదనపు ను",
+  "count": 1,
+  "new": "రామలక్ష్మణులను",
+  "page": 68,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 145,
+  "old": "నేనొక్కడిన",
+  "why": "ఒక్కడినే",
+  "count": 1,
+  "new": "నేనొక్కడినే",
+  "page": 68,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 145,
+  "old": "అజ్ఞాపించుమని",
+  "why": "ఆజ్ఞ",
+  "count": 1,
+  "new": "ఆజ్ఞాపించుమని",
+  "page": 68,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 146,
+  "old": "భీభత్స",
+  "why": "బీభత్సము",
+  "count": 1,
+  "new": "బీభత్స",
+  "page": 69,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 148,
+  "old": "తెరుకొనిన",
+  "why": "తేరుకొను",
+  "count": 1,
+  "new": "తేరుకొనిన",
+  "page": 70,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 148,
+  "old": "నెలకేసి",
+  "why": "నేల",
+  "count": 1,
+  "new": "నేలకేసి",
+  "page": 70,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 148,
+  "old": "వేను",
+  "why": "సె అక్షరం పోయింది",
+  "count": 1,
+  "new": "వేసెను",
+  "page": 70,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 148,
+  "old": "సుగ్రీవునుకి",
+  "why": "సుగ్రీవునికి",
+  "count": 2,
+  "new": "సుగ్రీవునికి",
+  "page": 70,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 148,
+  "old": "వద్దనుంది",
+  "why": "నుండి",
+  "count": 1,
+  "new": "వద్దనుండి",
+  "page": 70,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 149,
+  "old": "తెరుకున్న",
+  "why": "తేరుకొను",
+  "count": 1,
+  "new": "తేరుకున్న",
+  "page": 70,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 150,
+  "old": "కొరిరి",
+  "why": "కోరు",
+  "count": 1,
+  "new": "కోరిరి",
+  "page": 71,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 151,
+  "old": "నిన్నొక్కక్షణంలో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నిన్నొక్క క్షణంలో",
+  "page": 71,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 154,
+  "old": "దేవంతక",
+  "why": "దేవాంతకుడు",
+  "count": 1,
+  "new": "దేవాంతక",
+  "page": 73,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 154,
+  "old": "భయకరుడవు",
+  "why": "భయంకరుడు",
+  "count": 1,
+  "new": "భయంకరుడవు",
+  "page": 73,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 155,
+  "old": "ఆమోఘమైన",
+  "why": "అమోఘము",
+  "count": 2,
+  "new": "అమోఘమైన",
+  "page": 73,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 156,
+  "old": "ఎదుర్కోనడానికి",
+  "why": "ఎదుర్కొను",
+  "count": 1,
+  "new": "ఎదుర్కొనడానికి",
+  "page": 74,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 157,
+  "old": "అరచేతితి",
+  "why": "తో",
+  "count": 1,
+  "new": "అరచేతితో",
+  "page": 74,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 157,
+  "old": "ఆశ్వాన్ని",
+  "why": "అశ్వము",
+  "count": 1,
+  "new": "అశ్వాన్ని",
+  "page": 74,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 157,
+  "old": "తెరుకొని",
+  "why": "తేరుకొను",
+  "count": 1,
+  "new": "తేరుకొని",
+  "page": 74,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 157,
+  "old": "ధ్వానములునములు",
+  "why": "అదనపు అక్షరాలు",
+  "count": 1,
+  "new": "ధ్వానములు",
+  "page": 74,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 158,
+  "old": "త్రిశరుడు",
+  "why": "త్రిశిరుడు",
+  "count": 1,
+  "new": "త్రిశిరుడు",
+  "page": 74,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 158,
+  "old": "ఆదెబ్బకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ దెబ్బకు",
+  "page": 74,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 159,
+  "old": "వీరోచి తంగా",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "వీరోచితంగా",
+  "page": 75,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 159,
+  "old": "తెరుకొని",
+  "why": "తేరుకొను",
+  "count": 1,
+  "new": "తేరుకొని",
+  "page": 75,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 159,
+  "old": "వేసేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "వేసెను",
+  "page": 75,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 159,
+  "old": "అతను",
+  "why": "అతని మూడు తలలు",
+  "count": 1,
+  "new": "అతని",
+  "page": 75,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 162,
+  "old": "శబ్ద్ధమునకు",
+  "why": "శబ్దము",
+  "count": 1,
+  "new": "శబ్దమునకు",
+  "page": 76,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 162,
+  "old": "ఐంద్రస్త్రమును",
+  "why": "ఐంద్ర + అస్త్రము",
+  "count": 1,
+  "new": "ఐంద్రాస్త్రమును",
+  "page": 77,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 162,
+  "old": "వేసేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "వేసెను",
+  "page": 76,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 162,
+  "old": "యుద్ధంచేసిరి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "యుద్ధం చేసిరి",
+  "page": 77,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 164,
+  "old": "అంతపురమేగి",
+  "why": "అంతఃపురము",
+  "count": 1,
+  "new": "అంతఃపురమేగి",
+  "page": 77,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 166,
+  "old": "ఆమోఘమైన",
+  "why": "అమోఘము",
+  "count": 1,
+  "new": "అమోఘమైన",
+  "page": 78,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 167,
+  "old": "సుగ్రీవును",
+  "why": "సుగ్రీవుని గురించి",
+  "count": 1,
+  "new": "సుగ్రీవుని",
+  "page": 79,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 170,
+  "old": "ఇప్పుటి",
+  "why": "ఇప్పటి",
+  "count": 1,
+  "new": "ఇప్పటి",
+  "page": 80,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 171,
+  "old": "అంతపుర",
+  "why": "అంతఃపురము",
+  "count": 1,
+  "new": "అంతఃపుర",
+  "page": 81,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 172,
+  "old": "కోలాహాలమంతా",
+  "why": "కోలాహలము",
+  "count": 1,
+  "new": "కోలాహలమంతా",
+  "page": 81,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 174,
+  "old": "యుపాక్షుడు",
+  "why": "యూపాక్షుడు",
+  "count": 1,
+  "new": "యూపాక్షుడు",
+  "page": 82,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 174,
+  "old": "యుపాక్షునికి",
+  "why": "యూపాక్షుడు",
+  "count": 1,
+  "new": "యూపాక్షునికి",
+  "page": 82,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 174,
+  "old": "యుపాక్షుని",
+  "why": "యూపాక్షుడు",
+  "count": 1,
+  "new": "యూపాక్షుని",
+  "page": 82,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 175,
+  "old": "పిడికిలీనవలంబించి",
+  "why": "పిడికిలి",
+  "count": 1,
+  "new": "పిడికిలినవలంబించి",
+  "page": 82,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 175,
+  "old": "తీసేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "తీసెను",
+  "page": 82,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 176,
+  "old": "నీకుంభుని",
+  "why": "నికుంభుడు",
+  "count": 1,
+  "new": "నికుంభుని",
+  "page": 83,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 178,
+  "old": "సారథి",
+  "why": "సారథిని చంపివేసెను",
+  "count": 1,
+  "new": "సారథిని",
+  "page": 83,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 179,
+  "old": "యేట్లోనని",
+  "why": "ఎట్లు",
+  "count": 1,
+  "new": "యెట్లోనని",
+  "page": 85,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 180,
+  "old": "శీరోమణిని",
+  "why": "శిరోమణి",
+  "count": 1,
+  "new": "శిరోమణిని",
+  "page": 85,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 181,
+  "old": "దూరాగతానికి",
+  "why": "దురాగతము",
+  "count": 1,
+  "new": "దురాగతానికి",
+  "page": 85,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 182,
+  "old": "శిఖరాని",
+  "why": "శిఖరాన్ని",
+  "count": 1,
+  "new": "శిఖరాన్ని",
+  "page": 86,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 182,
+  "old": "రాముడున్నవైపు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "రాముడున్న వైపు",
+  "page": 86,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 183,
+  "old": "రామునికీ",
+  "why": "రామునికి",
+  "count": 1,
+  "new": "రామునికి",
+  "page": 86,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 184,
+  "old": "అన్నీవేళలా",
+  "why": "అన్ని వేళలా",
+  "count": 1,
+  "new": "అన్ని వేళలా",
+  "page": 87,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 185,
+  "old": "గ్రహీంచుము",
+  "why": "గ్రహించు",
+  "count": 1,
+  "new": "గ్రహించుము",
+  "page": 88,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 186,
+  "old": "ఆవధ్యుడు",
+  "why": "అవధ్యుడు",
+  "count": 1,
+  "new": "అవధ్యుడు",
+  "page": 88,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 186,
+  "old": "క్రమునకు",
+  "why": "కార్యక్రమము",
+  "count": 1,
+  "new": "క్రమమునకు",
+  "page": 88,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 187,
+  "old": "చేతిలోనె",
+  "why": "చేతిలోనే",
+  "count": 1,
+  "new": "చేతిలోనే",
+  "page": 88,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 187,
+  "old": "వెంటారాగా",
+  "why": "వెంట రాగా",
+  "count": 1,
+  "new": "వెంటరాగా",
+  "page": 88,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 188,
+  "old": "నియోగవంచ",
+  "why": "నియోగించు",
+  "count": 1,
+  "new": "నియోగింప",
+  "page": 89,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 189,
+  "old": "వానరులనెదర్కొనెను",
+  "why": "ఎదుర్కొను",
+  "count": 1,
+  "new": "వానరులనెదుర్కొనెను",
+  "page": 89,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 190,
+  "old": "చెరక",
+  "why": "చేరు",
+  "count": 1,
+  "new": "చేరక",
+  "page": 89,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 191,
+  "old": "ప్రక్కను",
+  "why": "ప్రక్కన",
+  "count": 1,
+  "new": "ప్రక్కన",
+  "page": 90,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 192,
+  "old": "నీకుంభిళకు",
+  "why": "నికుంభిళ",
+  "count": 1,
+  "new": "నికుంభిళకు",
+  "page": 90,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 194,
+  "old": "ఇతడోక్కడే",
+  "why": "ఒక్కడు",
+  "count": 1,
+  "new": "ఇతడొక్కడే",
+  "page": 91,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 195,
+  "old": "చంపివేసేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "చంపివేసెను",
+  "page": 92,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 195,
+  "old": "ఎప్పుడూ",
+  "why": "ఎప్పుడు ప్రయోగించేదీ",
+  "count": 1,
+  "new": "ఎప్పుడు",
+  "page": 92,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 196,
+  "old": "ఆనంతరము",
+  "why": "అనంతరము",
+  "count": 1,
+  "new": "అనంతరము",
+  "page": 92,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 196,
+  "old": "ప్రమాధి",
+  "why": "ప్రమాథి (థ)",
+  "count": 1,
+  "new": "ప్రమాథి",
+  "page": 92,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 197,
+  "old": "ఆయుద్ధమును",
+  "why": "ఆయుధము",
+  "count": 1,
+  "new": "ఆయుధమును",
+  "page": 93,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 197,
+  "old": "యముడోసంగిన",
+  "why": "ఒసగు",
+  "count": 1,
+  "new": "యముడొసంగిన",
+  "page": 93,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 198,
+  "old": "ఆమోఘమైన",
+  "why": "అమోఘము",
+  "count": 1,
+  "new": "అమోఘమైన",
+  "page": 93,
+  "version": "v9"
+ },
+ {
+  "part": "05-yuddha-kanda-part-1",
+  "para": 202,
+  "old": "రామునకి",
+  "why": "రామునకు",
+  "count": 1,
+  "new": "రామునకు",
+  "page": 94,
+  "version": "v9"
  }
 ]

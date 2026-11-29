@@ -1,12 +1,13 @@
 {
- "part": "05-yuddha-kanda-part-1",
+ "part": "06-yuddha-kanda-part-2",
  "page": 1,
  "per_run": 8,
  "finished": [
   "01-bala-kanda",
   "02-ayodhya-kanda-part-1",
   "03-ayodhya-kanda-part-2",
-  "04-aranya-kishkindha-sundara-kanda"
+  "04-aranya-kishkindha-sundara-kanda",
+  "05-yuddha-kanda-part-1"
  ],
- "runs": 61
+ "runs": 76
 }
