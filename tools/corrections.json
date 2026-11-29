@@ -5166,7 +5166,7 @@
   "why": "ఛ",
   "count": 1,
   "new": "యిచ్ఛగించము",
-  "page": 7,
+  "page": 8,
   "version": "v1"
  },
  {
@@ -5466,7 +5466,7 @@
   "why": "అర్థ (థ)",
   "count": 1,
   "new": "అనర్థం",
-  "page": 74,
+  "page": 73,
   "version": "v1"
  },
  {
@@ -5936,7 +5936,7 @@
   "why": "యుద్ధ (ధ)",
   "count": 1,
   "new": "యుద్ధకాంక్షతో",
-  "page": 157,
+  "page": 158,
   "version": "v1"
  },
  {
@@ -8796,7 +8796,7 @@
   "new": "అది మొదలు",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 72,
+  "page": 70,
   "version": "v2"
  },
  {
@@ -8816,7 +8816,7 @@
   "new": "సుగ్రీవులిద్దరూ ఒకే",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 74,
+  "page": 73,
   "version": "v2"
  },
  {
@@ -9076,7 +9076,7 @@
   "new": "సముద్రుడు మరియు",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 113,
+  "page": 112,
   "version": "v2"
  },
  {
@@ -9116,7 +9116,7 @@
   "new": "చూచి చెట్ల",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 125,
+  "page": 124,
   "version": "v2"
  },
  {
@@ -9176,7 +9176,7 @@
   "new": "స్వల్పంగా ఎదురు",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 129,
+  "page": 128,
   "version": "v2"
  },
  {
@@ -9646,7 +9646,7 @@
   "new": "అని పలికెను",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 153,
+  "page": 152,
   "version": "v2"
  },
  {
@@ -9656,7 +9656,7 @@
   "new": "అని పలికెను",
   "why": "రెండు పదాల మధ్య ఖాళీ",
   "count": 1,
-  "page": 163,
+  "page": 162,
   "version": "v2"
  },
  {
@@ -17238,5 +17238,2925 @@
   "new": "మంగళా శాసనములు",
   "page": 57,
   "version": "v7"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 4,
+  "old": "యీరాక్షసుడిని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "యీ రాక్షసుడిని",
+  "page": 3,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 4,
+  "old": "తెలియకోరుతున్నాము",
+  "why": "కోరు (గసడదవాదేశం)",
+  "count": 1,
+  "new": "తెలియగోరుతున్నాము",
+  "page": 4,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 6,
+  "old": "ఆరాక్షసుడు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ రాక్షసుడు",
+  "page": 4,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 6,
+  "old": "చేతని",
+  "why": "చేయి",
+  "count": 1,
+  "new": "చేతిని",
+  "page": 4,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 6,
+  "old": "ప్రయత్నంచినా",
+  "why": "ప్రయత్నించు",
+  "count": 1,
+  "new": "ప్రయత్నించినా",
+  "page": 5,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 8,
+  "old": "దృడ",
+  "why": "దృఢ (ఢ)",
+  "count": 1,
+  "new": "దృఢ",
+  "page": 5,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 14,
+  "old": "ఆమృగాలను",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ మృగాలను",
+  "page": 8,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 14,
+  "old": "యిచ్ఛగించము",
+  "why": "ఇచ్చగించు (చ)",
+  "count": 1,
+  "new": "యిచ్చగించము",
+  "page": 8,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 16,
+  "old": "సీత దేవి",
+  "why": "సీతాదేవి",
+  "count": 1,
+  "new": "సీతా దేవి",
+  "page": 9,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 18,
+  "old": "పారాయణయైన",
+  "why": "పరాయణ",
+  "count": 1,
+  "new": "పరాయణయైన",
+  "page": 10,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 18,
+  "old": "ఉన్నతరుణంలో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఉన్న తరుణంలో",
+  "page": 10,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 18,
+  "old": "సముపార్జిచిన",
+  "why": "సముపార్జించు",
+  "count": 1,
+  "new": "సముపార్జించిన",
+  "page": 10,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 18,
+  "old": "ఈరాక్షసులందరిని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ రాక్షసులందరిని",
+  "page": 10,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 19,
+  "old": "ఆసరస్సులో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ సరస్సులో",
+  "page": 11,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 20,
+  "old": "ఆసరస్సు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ సరస్సు",
+  "page": 11,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 20,
+  "old": "ధర్మభృతు",
+  "why": "పేరు ముందు ఇలాగే",
+  "count": 1,
+  "new": "ధర్మభృత్తు",
+  "page": 11,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 22,
+  "old": "సుతీక్ష",
+  "why": "సుతీక్ష్ణ",
+  "count": 1,
+  "new": "సుతీక్ష్ణ",
+  "page": 12,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 26,
+  "old": "పేరుతొ",
+  "why": "తో",
+  "count": 1,
+  "new": "పేరుతో",
+  "page": 13,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 26,
+  "old": "ఆమహర్షికి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ మహర్షికి",
+  "page": 13,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 28,
+  "old": "కొసాగెను",
+  "why": "ఒసగు",
+  "count": 1,
+  "new": "కొసగెను",
+  "page": 14,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 31,
+  "old": "కాలంక్షేపాలతో",
+  "why": "కాలక్షేపము",
+  "count": 1,
+  "new": "కాలక్షేపాలతో",
+  "page": 15,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 32,
+  "old": "స్ఫూరద్రూపి",
+  "why": "స్ఫురద్రూపి",
+  "count": 1,
+  "new": "స్ఫురద్రూపి",
+  "page": 16,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 33,
+  "old": "వివాహమాడని",
+  "why": "ఆడుమని",
+  "count": 1,
+  "new": "వివాహమాడమని",
+  "page": 16,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 34,
+  "old": "చెసే",
+  "why": "చేసే",
+  "count": 1,
+  "new": "చేసే",
+  "page": 17,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 35,
+  "old": "ఓక",
+  "why": "ఒక",
+  "count": 1,
+  "new": "ఒక",
+  "page": 17,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 39,
+  "old": "సూచనాలు",
+  "why": "సూచనలు",
+  "count": 1,
+  "new": "సూచనలు",
+  "page": 19,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 42,
+  "old": "చుసిన",
+  "why": "చూచు",
+  "count": 1,
+  "new": "చూసిన",
+  "page": 20,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 43,
+  "old": "చుసిన",
+  "why": "చూచు",
+  "count": 1,
+  "new": "చూసిన",
+  "page": 20,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 44,
+  "old": "త్రిశిరుని మరణించి",
+  "why": "కర్త త్రిశిరుడు",
+  "count": 1,
+  "new": "త్రిశిరుడు మరణించి",
+  "page": 21,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 47,
+  "old": "విజృంభిచి",
+  "why": "విజృంభించు",
+  "count": 1,
+  "new": "విజృంభించి",
+  "page": 22,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 49,
+  "old": "సంతషముతో",
+  "why": "సంతోషము",
+  "count": 1,
+  "new": "సంతోషముతో",
+  "page": 22,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 51,
+  "old": "కౄరులైన",
+  "why": "క్రూర",
+  "count": 1,
+  "new": "క్రూరులైన",
+  "page": 22,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 53,
+  "old": "నున్నఖర",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నున్న ఖర",
+  "page": 24,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 53,
+  "old": "రాక్షసులందరిననీ",
+  "why": "అందరినీ",
+  "count": 1,
+  "new": "రాక్షసులందరినీ",
+  "page": 24,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 53,
+  "old": "చుసిన",
+  "why": "చూచు",
+  "count": 1,
+  "new": "చూసిన",
+  "page": 24,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 54,
+  "old": "ఆరాత్రి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ రాత్రి",
+  "page": 25,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 57,
+  "old": "నిశ్శబ్ధంగా",
+  "why": "నిశ్శబ్దము",
+  "count": 1,
+  "new": "నిశ్శబ్దంగా",
+  "page": 25,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 57,
+  "old": "తెచుకొమ్మని",
+  "why": "తెచ్చుకొను",
+  "count": 1,
+  "new": "తెచ్చుకొమ్మని",
+  "page": 25,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 59,
+  "old": "తలలో",
+  "why": "పది తలలలో",
+  "count": 1,
+  "new": "తలలలో",
+  "page": 26,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 60,
+  "old": "అతనిశౌర్యపరాక్రమాలెటువంటివో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "అతని శౌర్యపరాక్రమాలెటువంటివో",
+  "page": 27,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 61,
+  "old": "స్ఫూరద్రూపి",
+  "why": "స్ఫురద్రూపి",
+  "count": 1,
+  "new": "స్ఫురద్రూపి",
+  "page": 27,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 62,
+  "old": "నిర్లక్శ్యంగా",
+  "why": "నిర్లక్ష్యము (క్ష)",
+  "count": 1,
+  "new": "నిర్లక్ష్యంగా",
+  "page": 27,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 62,
+  "old": "శత్రువైన",
+  "why": "ఏ శత్రువైనా",
+  "count": 1,
+  "new": "శత్రువైనా",
+  "page": 27,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 67,
+  "old": "రొషావేశ",
+  "why": "రోషము",
+  "count": 1,
+  "new": "రోషావేశ",
+  "page": 29,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 68,
+  "old": "వెళ్ళకొట్టబడి",
+  "why": "వెళ్లగొట్టు",
+  "count": 1,
+  "new": "వెళ్లగొట్టబడి",
+  "page": 29,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 68,
+  "old": "అ",
+  "why": "ఆ కారణంగా",
+  "count": 1,
+  "new": "ఆ",
+  "page": 29,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 69,
+  "old": "రామలక్మణులను",
+  "why": "లక్ష్మణ",
+  "count": 1,
+  "new": "రామలక్ష్మణులను",
+  "page": 29,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 70,
+  "old": "పెదవుల",
+  "why": "పెదవులు తడారిపోయి",
+  "count": 1,
+  "new": "పెదవులు",
+  "page": 30,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 76,
+  "old": "నాతొ",
+  "why": "తో",
+  "count": 1,
+  "new": "నాతో",
+  "page": 31,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 77,
+  "old": "పంపంపడానికి",
+  "why": "రెండుసార్లు టైపు",
+  "count": 1,
+  "new": "పంపడానికి",
+  "page": 31,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 77,
+  "old": "విశ్వా మిత్రుడు",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "విశ్వామిత్రుడు",
+  "page": 31,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 81,
+  "old": "నిర్ముఖమాటంగా",
+  "why": "మొహమాటము",
+  "count": 1,
+  "new": "నిర్మొహమాటంగా",
+  "page": 33,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 82,
+  "old": "చెప్పకూడని",
+  "why": "కూడదు అని",
+  "count": 1,
+  "new": "చెప్పకూడదని",
+  "page": 33,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 87,
+  "old": "అంగీకిరించి",
+  "why": "అంగీకరించు",
+  "count": 1,
+  "new": "అంగీకరించి",
+  "page": 35,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 87,
+  "old": "ఈరాక్షసుడిని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ రాక్షసుడిని",
+  "page": 35,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 87,
+  "old": "జాగ్రతగా",
+  "why": "జాగ్రత్త",
+  "count": 1,
+  "new": "జాగ్రత్తగా",
+  "page": 35,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 90,
+  "old": "కొద్దీ",
+  "why": "కొద్ది సేపు",
+  "count": 1,
+  "new": "కొద్ది",
+  "page": 37,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 90,
+  "old": "ఆరాక్షసుణ్ని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ రాక్షసుణ్ని",
+  "page": 37,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 92,
+  "old": "దేవేతలే",
+  "why": "దేవతలు",
+  "count": 1,
+  "new": "దేవతలే",
+  "page": 37,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 96,
+  "old": "నావ్రతము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నా వ్రతము",
+  "page": 39,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 99,
+  "old": "నీబుద్ధి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నీ బుద్ధి",
+  "page": 40,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 100,
+  "old": "వికటాట్టహాసంచేస్తూ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వికటాట్టహాసం చేస్తూ",
+  "page": 41,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 102,
+  "old": "కౄరుడు",
+  "why": "క్రూర",
+  "count": 1,
+  "new": "క్రూరుడు",
+  "page": 41,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 102,
+  "old": "ఈరాక్షసుడు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ రాక్షసుడు",
+  "page": 41,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 104,
+  "old": "విరగ్గొటెను",
+  "why": "కొట్టెను",
+  "count": 1,
+  "new": "విరగ్గొట్టెను",
+  "page": 42,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 105,
+  "old": "జటాయును",
+  "why": "జటాయువు",
+  "count": 2,
+  "new": "జటాయువును",
+  "page": 42,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 120,
+  "old": "వెళ్లీ",
+  "why": "వెళ్లి",
+  "count": 1,
+  "new": "వెళ్లి",
+  "page": 48,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 122,
+  "old": "రాక్షసులెవరైనాభక్షించి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "రాక్షసులెవరైనా భక్షించి",
+  "page": 49,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 123,
+  "old": "ఆజ్ఞ్యగా",
+  "why": "ఆజ్ఞ",
+  "count": 1,
+  "new": "ఆజ్ఞగా",
+  "page": 49,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 124,
+  "old": "అక్కుడున్న",
+  "why": "అక్కడ",
+  "count": 1,
+  "new": "అక్కడున్న",
+  "page": 50,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 125,
+  "old": "కొద్దీ",
+  "why": "కొద్ది దూరం",
+  "count": 2,
+  "new": "కొద్ది",
+  "page": 50,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 125,
+  "old": "పూలెనని",
+  "why": "పూలే అని",
+  "count": 1,
+  "new": "పూలేనని",
+  "page": 50,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 127,
+  "old": "తెచ్చినాకప్పగించకుంటే",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "తెచ్చి నాకప్పగించకుంటే",
+  "page": 51,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 127,
+  "old": "ప్రయోగించిండానికి",
+  "why": "ప్రయోగించు",
+  "count": 1,
+  "new": "ప్రయోగించడానికి",
+  "page": 51,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 130,
+  "old": "నీవారాక్షసుడిని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నీవా రాక్షసుడిని",
+  "page": 52,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 131,
+  "old": "కాపాడేప్రయత్నంలో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కాపాడే ప్రయత్నంలో",
+  "page": 52,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 131,
+  "old": "ప్రాణాలొదడానికి",
+  "why": "ఒదలు",
+  "count": 1,
+  "new": "ప్రాణాలొదలడానికి",
+  "page": 53,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 131,
+  "old": "జటాయును",
+  "why": "జటాయువు",
+  "count": 1,
+  "new": "జటాయువును",
+  "page": 53,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 134,
+  "old": "జటాయుకు",
+  "why": "జటాయువు",
+  "count": 1,
+  "new": "జటాయువుకు",
+  "page": 53,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 134,
+  "old": "స్థనాలు",
+  "why": "స్తనము (త)",
+  "count": 1,
+  "new": "స్తనాలు",
+  "page": 54,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 135,
+  "old": "ఎదో",
+  "why": "ఏదో",
+  "count": 1,
+  "new": "ఏదో",
+  "page": 54,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 138,
+  "old": "నాతొ",
+  "why": "తో",
+  "count": 1,
+  "new": "నాతో",
+  "page": 55,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 139,
+  "old": "అతినితో",
+  "why": "అతను",
+  "count": 1,
+  "new": "అతనితో",
+  "page": 55,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 146,
+  "old": "మతంగా",
+  "why": "మతంగ ముని",
+  "count": 1,
+  "new": "మతంగ",
+  "page": 58,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 149,
+  "old": "ఏంతో",
+  "why": "ఎంతో",
+  "count": 1,
+  "new": "ఎంతో",
+  "page": 60,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 150,
+  "old": "కనిపించకపొతే",
+  "why": "పోతే",
+  "count": 1,
+  "new": "కనిపించకపోతే",
+  "page": 60,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 150,
+  "old": "చేసుకొమ్మని",
+  "why": "జాగ్రత్తగా చూసుకొను",
+  "count": 1,
+  "new": "చూసుకొమ్మని",
+  "page": 61,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 151,
+  "old": "నీవింతవిచారించవలసిన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నీవింత విచారించవలసిన",
+  "page": 61,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 151,
+  "old": "పొతే",
+  "why": "పోతే",
+  "count": 1,
+  "new": "పోతే",
+  "page": 61,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 152,
+  "old": "చుసిన",
+  "why": "చూచు",
+  "count": 1,
+  "new": "చూసిన",
+  "page": 61,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 154,
+  "old": "చుస్తే",
+  "why": "చూచు",
+  "count": 1,
+  "new": "చూస్తే",
+  "page": 62,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 156,
+  "old": "ఇంతకూ",
+  "why": "ఇంతకు ముందే",
+  "count": 1,
+  "new": "ఇంతకు",
+  "page": 63,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 157,
+  "old": "పేరుతొ",
+  "why": "తో",
+  "count": 1,
+  "new": "పేరుతో",
+  "page": 63,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 162,
+  "old": "ముటను",
+  "why": "మూట",
+  "count": 1,
+  "new": "మూటను",
+  "page": 65,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 163,
+  "old": "సీత దేవి",
+  "why": "సీతాదేవి",
+  "count": 1,
+  "new": "సీతా దేవి",
+  "page": 66,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 166,
+  "old": "వారుంచిననూ",
+  "why": "వారించు",
+  "count": 1,
+  "new": "వారించిననూ",
+  "page": 67,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 169,
+  "old": "రక్షించుకొవడానికి",
+  "why": "కోవడానికి",
+  "count": 1,
+  "new": "రక్షించుకోవడానికి",
+  "page": 69,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 171,
+  "old": "గర్వన్తో",
+  "why": "గర్వంతో",
+  "count": 1,
+  "new": "గర్వంతో",
+  "page": 69,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 172,
+  "old": "మేడలో",
+  "why": "మెడ (కంఠం)",
+  "count": 1,
+  "new": "మెడలో",
+  "page": 70,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 173,
+  "old": "నెలకు",
+  "why": "నేల",
+  "count": 1,
+  "new": "నేలకు",
+  "page": 70,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 175,
+  "old": "మాతంగాశ్రమానికి",
+  "why": "మతంగ",
+  "count": 1,
+  "new": "మతంగాశ్రమానికి",
+  "page": 70,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 180,
+  "old": "బాణప్రయోగంచేస్తే",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "బాణప్రయోగం చేస్తే",
+  "page": 73,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 180,
+  "old": "మేడలో",
+  "why": "మెడ (కంఠం)",
+  "count": 1,
+  "new": "మెడలో",
+  "page": 73,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 187,
+  "old": "ధరాత్ముడవు",
+  "why": "ధర్మాత్ముడు",
+  "count": 1,
+  "new": "ధర్మాత్ముడవు",
+  "page": 76,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 187,
+  "old": "అధర్మన్గా",
+  "why": "అధర్మంగా",
+  "count": 1,
+  "new": "అధర్మంగా",
+  "page": 76,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 188,
+  "old": "అలోచించి",
+  "why": "ఆలోచన",
+  "count": 1,
+  "new": "ఆలోచించి",
+  "page": 77,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 189,
+  "old": "ధర్మార్థలను",
+  "why": "ధర్మార్థాలు",
+  "count": 1,
+  "new": "ధర్మార్థాలను",
+  "page": 77,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 190,
+  "old": "ఈతప్పుకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ తప్పుకు",
+  "page": 78,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 190,
+  "old": "శాక్షార్హుడవు",
+  "why": "శిక్ష",
+  "count": 1,
+  "new": "శిక్షార్హుడవు",
+  "page": 78,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 191,
+  "old": "సూక్షమైనది",
+  "why": "సూక్ష్మము",
+  "count": 1,
+  "new": "సూక్ష్మమైనది",
+  "page": 78,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 192,
+  "old": "అజ్ఞ్యానానికి",
+  "why": "అజ్ఞానము",
+  "count": 1,
+  "new": "అజ్ఞానానికి",
+  "page": 78,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 192,
+  "old": "తప్పుక్షమించు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "తప్పు క్షమించు",
+  "page": 78,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 194,
+  "old": "చేరిని",
+  "why": "చేరిన తార",
+  "count": 1,
+  "new": "చేరిన",
+  "page": 79,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 196,
+  "old": "పరిపరిపాలన",
+  "why": "రెండుసార్లు టైపు",
+  "count": 1,
+  "new": "పరిపాలన",
+  "page": 80,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 201,
+  "old": "దుఖాన్ని",
+  "why": "దుఃఖము",
+  "count": 1,
+  "new": "దుఃఖాన్ని",
+  "page": 82,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 201,
+  "old": "ఈవానర",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ వానర",
+  "page": 82,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 202,
+  "old": "మంచిసదుపాయాలుగల",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "మంచి సదుపాయాలుగల",
+  "page": 82,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 203,
+  "old": "ఈసమయంలో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఈ సమయంలో",
+  "page": 83,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 203,
+  "old": "చేప్తాడు",
+  "why": "చెప్పు",
+  "count": 1,
+  "new": "చెప్తాడు",
+  "page": 83,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 204,
+  "old": "ప రాక్రమం",
+  "why": "విడిపోయిన పదం",
+  "count": 1,
+  "new": "పరాక్రమం",
+  "page": 84,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 204,
+  "old": "మూలాల",
+  "why": "నలు మూలల",
+  "count": 1,
+  "new": "మూలల",
+  "page": 84,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 205,
+  "old": "పెల్లుబుతున్న",
+  "why": "పెల్లుబుకు",
+  "count": 1,
+  "new": "పెల్లుబుకుతున్న",
+  "page": 84,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 205,
+  "old": "చుసిన",
+  "why": "చూచు",
+  "count": 1,
+  "new": "చూసిన",
+  "page": 85,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 205,
+  "old": "అలోచించి",
+  "why": "ఆలోచన",
+  "count": 1,
+  "new": "ఆలోచించి",
+  "page": 85,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 206,
+  "old": "రూపంతోయున్నలక్ష్మణున్ని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "రూపంతోయున్న లక్ష్మణున్ని",
+  "page": 85,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 206,
+  "old": "చుసిన",
+  "why": "చూచు",
+  "count": 2,
+  "new": "చూసిన",
+  "page": 85,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 206,
+  "old": "శుత్రు",
+  "why": "శత్రు దమనుడు",
+  "count": 1,
+  "new": "శత్రు",
+  "page": 85,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 211,
+  "old": "నిర్లక్షముగా",
+  "why": "నిర్లక్ష్యము",
+  "count": 1,
+  "new": "నిర్లక్ష్యముగా",
+  "page": 87,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 211,
+  "old": "విషయాన్నీ",
+  "why": "ద్వితీయా విభక్తి",
+  "count": 1,
+  "new": "విషయాన్ని",
+  "page": 87,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 212,
+  "old": "దేవుడుప్రకటించిన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "దేవుడు ప్రకటించిన",
+  "page": 88,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 217,
+  "old": "సంత్సరాలు",
+  "why": "సంవత్సరము",
+  "count": 1,
+  "new": "సంవత్సరాలు",
+  "page": 89,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 218,
+  "old": "ఆజ్ఞ్యాపించి",
+  "why": "ఆజ్ఞాపించు",
+  "count": 1,
+  "new": "ఆజ్ఞాపించి",
+  "page": 89,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 218,
+  "old": "సమర్దుడెవరు",
+  "why": "సమర్థుడు (థ)",
+  "count": 1,
+  "new": "సమర్థుడెవరు",
+  "page": 89,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 219,
+  "old": "ఆజ్ఞ్యాపించెను",
+  "why": "ఆజ్ఞాపించు",
+  "count": 1,
+  "new": "ఆజ్ఞాపించెను",
+  "page": 89,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 221,
+  "old": "అజ్ఞా పింపుము",
+  "why": "ఆజ్ఞాపించు",
+  "count": 1,
+  "new": "ఆజ్ఞాపింపుము",
+  "page": 90,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 224,
+  "old": "ఆణువణువూ",
+  "why": "అణువు",
+  "count": 1,
+  "new": "అణువణువూ",
+  "page": 92,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 225,
+  "old": "ఆప్రదేశాలలో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ ప్రదేశాలలో",
+  "page": 92,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 225,
+  "old": "విధాన్ని",
+  "why": "విధానము",
+  "count": 1,
+  "new": "విధానాన్ని",
+  "page": 92,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 225,
+  "old": "గడువుమీరకుండా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "గడువు మీరకుండా",
+  "page": 92,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 226,
+  "old": "తానూ",
+  "why": "తాను చెప్పని",
+  "count": 1,
+  "new": "తాను",
+  "page": 92,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 227,
+  "old": "సీత దేవి",
+  "why": "సీతాదేవి",
+  "count": 1,
+  "new": "సీతా దేవి",
+  "page": 93,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 229,
+  "old": "అన్నీ",
+  "why": "అన్ని ప్రదేశాలు",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 93,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 229,
+  "old": "తిరిగుతూ",
+  "why": "తిరుగు",
+  "count": 1,
+  "new": "తిరుగుతూ",
+  "page": 93,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 229,
+  "old": "వెంటాడం",
+  "why": "వెంటాడు",
+  "count": 1,
+  "new": "వెంటాడడం",
+  "page": 93,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 230,
+  "old": "తెలుకోలేక",
+  "why": "తెలుసుకొను",
+  "count": 1,
+  "new": "తెలుసుకోలేక",
+  "page": 94,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 230,
+  "old": "జడ",
+  "why": "సీతమ్మ జాడ",
+  "count": 1,
+  "new": "జాడ",
+  "page": 94,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 231,
+  "old": "ఆణువణువూ",
+  "why": "అణువు",
+  "count": 1,
+  "new": "అణువణువూ",
+  "page": 94,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 231,
+  "old": "ఆడవిలో",
+  "why": "అడవి",
+  "count": 1,
+  "new": "అడవిలో",
+  "page": 94,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 232,
+  "old": "ఆప్రదేశమంతా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ ప్రదేశమంతా",
+  "page": 95,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 233,
+  "old": "పొతే",
+  "why": "పోతే",
+  "count": 1,
+  "new": "పోతే",
+  "page": 95,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 233,
+  "old": "రామలక్ష్మణలు",
+  "why": "లక్ష్మణులు",
+  "count": 1,
+  "new": "రామలక్ష్మణులు",
+  "page": 95,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 233,
+  "old": "మళ్లి",
+  "why": "మళ్లీ",
+  "count": 1,
+  "new": "మళ్లీ",
+  "page": 95,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 233,
+  "old": "చాలాసేపటి",
+  "why": "సేపటికి",
+  "count": 1,
+  "new": "చాలాసేపటికి",
+  "page": 95,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 234,
+  "old": "రసులెవరివి",
+  "why": "రత్న రాసులు",
+  "count": 1,
+  "new": "రాసులెవరివి",
+  "page": 95,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 235,
+  "old": "అయన",
+  "why": "ఆయన",
+  "count": 2,
+  "new": "ఆయన",
+  "page": 96,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 236,
+  "old": "నాకప్పగించిన్నది",
+  "why": "అప్పగించినది",
+  "count": 1,
+  "new": "నాకప్పగించినది",
+  "page": 96,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 237,
+  "old": "సీతమ్మనన్వేషిస్తు",
+  "why": "ఊ దీర్ఘం",
+  "count": 1,
+  "new": "సీతమ్మనన్వేషిస్తూ",
+  "page": 96,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 239,
+  "old": "ప్రాయోప్రవేశం",
+  "why": "ప్రాయోపవేశము",
+  "count": 1,
+  "new": "ప్రాయోపవేశం",
+  "page": 97,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 242,
+  "old": "ఉండదుతన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఉండదు తన",
+  "page": 98,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 244,
+  "old": "అతనకి",
+  "why": "అతనికి",
+  "count": 1,
+  "new": "అతనికి",
+  "page": 99,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 245,
+  "old": "నాతమ్ముడైన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నా తమ్ముడైన",
+  "page": 99,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 248,
+  "old": "ఆస్థితిలో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ స్థితిలో",
+  "page": 100,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 249,
+  "old": "విషములు",
+  "why": "విషయము",
+  "count": 1,
+  "new": "విషయములు",
+  "page": 101,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 249,
+  "old": "అయన",
+  "why": "ఆయన",
+  "count": 1,
+  "new": "ఆయన",
+  "page": 101,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 249,
+  "old": "అమెపదే",
+  "why": "ఆమె; కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆమె పదే",
+  "page": 101,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 251,
+  "old": "సీత దేవి",
+  "why": "సీతాదేవి",
+  "count": 1,
+  "new": "సీతా దేవి",
+  "page": 102,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 251,
+  "old": "సుపార్శవుని",
+  "why": "సుపార్శ్వుడు",
+  "count": 1,
+  "new": "సుపార్శ్వుని",
+  "page": 102,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 252,
+  "old": "నారెక్కలు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "నా రెక్కలు",
+  "page": 103,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 253,
+  "old": "తెలుకుని",
+  "why": "తెలుసుకొను",
+  "count": 1,
+  "new": "తెలుసుకుని",
+  "page": 104,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 253,
+  "old": "లంఘిచ",
+  "why": "లంఘించు",
+  "count": 1,
+  "new": "లంఘించ",
+  "page": 104,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 254,
+  "old": "మైన్డుడు",
+  "why": "మైందుడు",
+  "count": 1,
+  "new": "మైందుడు",
+  "page": 104,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 255,
+  "old": "మైన్డుడు",
+  "why": "మైందుడు",
+  "count": 1,
+  "new": "మైందుడు",
+  "page": 105,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 256,
+  "old": "సామర్ఢ్యము",
+  "why": "సామర్థ్యము (థ)",
+  "count": 1,
+  "new": "సామర్థ్యము",
+  "page": 105,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 258,
+  "old": "వాడగుని",
+  "why": "అగును అని",
+  "count": 1,
+  "new": "వాడగునని",
+  "page": 107,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 259,
+  "old": "పేరుతొ",
+  "why": "తో",
+  "count": 1,
+  "new": "పేరుతో",
+  "page": 107,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 260,
+  "old": "యథా తదంగా",
+  "why": "యథాతథము",
+  "count": 1,
+  "new": "యథాతథంగా",
+  "page": 107,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 263,
+  "old": "పశిమదిశకు",
+  "why": "పశ్చిమము",
+  "count": 1,
+  "new": "పశ్చిమదిశకు",
+  "page": 108,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 267,
+  "old": "అంగుళీయకముని",
+  "why": "ద్వితీయా విభక్తి",
+  "count": 1,
+  "new": "అంగుళీయకమును",
+  "page": 110,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 267,
+  "old": "హనుమంతునిపద",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "హనుమంతుని పద",
+  "page": 110,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 267,
+  "old": "మాటలువినిరి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "మాటలు వినిరి",
+  "page": 110,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 267,
+  "old": "అక్కడజానకి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "అక్కడ జానకి",
+  "page": 110,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 269,
+  "old": "కొద్దిగావిశ్రమించి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కొద్దిగా విశ్రమించి",
+  "page": 111,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 270,
+  "old": "కోన",
+  "why": "కొనసాగించు",
+  "count": 1,
+  "new": "కొన",
+  "page": 111,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 271,
+  "old": "అగుటకు",
+  "why": "ఆగు",
+  "count": 1,
+  "new": "ఆగుటకు",
+  "page": 112,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 273,
+  "old": "పూర్తిగానెరవేర్చెను",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "పూర్తిగా నెరవేర్చెను",
+  "page": 113,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 273,
+  "old": "అయన",
+  "why": "ఆయన",
+  "count": 1,
+  "new": "ఆయన",
+  "page": 113,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 274,
+  "old": "సురమ",
+  "why": "పేరు సురస",
+  "count": 3,
+  "new": "సురస",
+  "page": 113,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 277,
+  "old": "సూర్యాస్తమమైన",
+  "why": "సూర్యాస్తమయము",
+  "count": 1,
+  "new": "సూర్యాస్తమయమైన",
+  "page": 115,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 277,
+  "old": "చేసుకుకి",
+  "why": "చేసుకొను",
+  "count": 1,
+  "new": "చేసుకొని",
+  "page": 115,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 277,
+  "old": "ఆజ్ఞ్యానువర్తిని",
+  "why": "ఆజ్ఞ",
+  "count": 1,
+  "new": "ఆజ్ఞానువర్తిని",
+  "page": 115,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 277,
+  "old": "ఆదెబ్బకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ దెబ్బకు",
+  "page": 116,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 278,
+  "old": "గలభవనములను",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "గల భవనములను",
+  "page": 116,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 279,
+  "old": "ఎక్కడ",
+  "why": "ఎక్కడా కనబడలేదు",
+  "count": 1,
+  "new": "ఎక్కడా",
+  "page": 117,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 282,
+  "old": "స్దాన",
+  "why": "స్థానము (థ)",
+  "count": 1,
+  "new": "స్థాన",
+  "page": 118,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 282,
+  "old": "మండోదరికి",
+  "why": "మండోదరిని చూచి",
+  "count": 1,
+  "new": "మండోదరిని",
+  "page": 118,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 283,
+  "old": "నిషితముగా",
+  "why": "నిశితము (శ)",
+  "count": 1,
+  "new": "నిశితముగా",
+  "page": 119,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 284,
+  "old": "వెదికెననూ",
+  "why": "వెదికిననూ",
+  "count": 1,
+  "new": "వెదికిననూ",
+  "page": 119,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 284,
+  "old": "మధ్య",
+  "why": "మద్యము (కల్లు)",
+  "count": 2,
+  "new": "మద్య",
+  "page": 119,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 284,
+  "old": "అంతఃపురలో",
+  "why": "అంతఃపురము",
+  "count": 1,
+  "new": "అంతఃపురములో",
+  "page": 120,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 284,
+  "old": "దీర్ఘాలోచలో",
+  "why": "ఆలోచన",
+  "count": 1,
+  "new": "దీర్ఘాలోచనలో",
+  "page": 120,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 286,
+  "old": "మారుత్గణాలకు",
+  "why": "మరుద్గణములు",
+  "count": 1,
+  "new": "మరుద్గణాలకు",
+  "page": 121,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 286,
+  "old": "నాలు",
+  "why": "నలు దిక్కులు",
+  "count": 1,
+  "new": "నలు",
+  "page": 121,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 287,
+  "old": "ప్రకృతిని",
+  "why": "ప్రకృతి శోభ",
+  "count": 1,
+  "new": "ప్రకృతి",
+  "page": 121,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 287,
+  "old": "వైపులపరిశీలనగా",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వైపుల పరిశీలనగా",
+  "page": 121,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 287,
+  "old": "పొడగబడి",
+  "why": "పొదుగు",
+  "count": 1,
+  "new": "పొదగబడి",
+  "page": 121,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 290,
+  "old": "స్త్రీలమధ్య",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "స్త్రీల మధ్య",
+  "page": 124,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 290,
+  "old": "ఆచెట్టు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ చెట్టు",
+  "page": 124,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 292,
+  "old": "భర్త్రుశోకంతో",
+  "why": "భర్తృ",
+  "count": 1,
+  "new": "భర్తృశోకంతో",
+  "page": 124,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 292,
+  "old": "నున్ను",
+  "why": "నన్ను వరించి",
+  "count": 1,
+  "new": "నన్ను",
+  "page": 124,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 293,
+  "old": "భర్యల",
+  "why": "భార్య",
+  "count": 1,
+  "new": "భార్యల",
+  "page": 125,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 294,
+  "old": "అల్కపురిలోనైనా",
+  "why": "అలకాపురి",
+  "count": 1,
+  "new": "అలకాపురిలోనైనా",
+  "page": 125,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 295,
+  "old": "తీసుకెళ్ళేను",
+  "why": "భూతకాలం -ఎను",
+  "count": 1,
+  "new": "తీసుకెళ్లెను",
+  "page": 126,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 296,
+  "old": "మామాట",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "మా మాట",
+  "page": 127,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 298,
+  "old": "రాక్ష",
+  "why": "రాక్షస స్త్రీలు",
+  "count": 1,
+  "new": "రాక్షస",
+  "page": 127,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 298,
+  "old": "సీత దేవి",
+  "why": "సీతాదేవి",
+  "count": 1,
+  "new": "సీతా దేవి",
+  "page": 127,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 298,
+  "old": "ఇచ్చగించాను",
+  "why": "వ్యతిరేకార్థం",
+  "count": 1,
+  "new": "ఇచ్చగించను",
+  "page": 127,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 299,
+  "old": "లోనయ్యేనా",
+  "why": "అయ్యెను",
+  "count": 1,
+  "new": "లోనయ్యెనా",
+  "page": 128,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 299,
+  "old": "దళాయతాక్షడు",
+  "why": "అక్షుడు",
+  "count": 1,
+  "new": "దళాయతాక్షుడు",
+  "page": 128,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 299,
+  "old": "రోదించుచుడెను",
+  "why": "ఉండెను",
+  "count": 1,
+  "new": "రోదించుచుండెను",
+  "page": 128,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 300,
+  "old": "ఎదురు",
+  "why": "అదురుట (శకునం)",
+  "count": 1,
+  "new": "అదురు",
+  "page": 128,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 302,
+  "old": "సీత దేవి",
+  "why": "సీతాదేవి",
+  "count": 1,
+  "new": "సీతా దేవి",
+  "page": 130,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 302,
+  "old": "అదిలినట్లు",
+  "why": "అదురు",
+  "count": 1,
+  "new": "అదిరినట్లు",
+  "page": 130,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 303,
+  "old": "సీత దేవి",
+  "why": "సీతాదేవి",
+  "count": 1,
+  "new": "సీతా దేవి",
+  "page": 131,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 303,
+  "old": "అలోచించి",
+  "why": "ఆలోచన",
+  "count": 1,
+  "new": "ఆలోచించి",
+  "page": 131,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 303,
+  "old": "చేసేదని",
+  "why": "చేసెదను అని",
+  "count": 1,
+  "new": "చేసెదనని",
+  "page": 131,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 305,
+  "old": "నాలు",
+  "why": "నలు దిక్కులు",
+  "count": 1,
+  "new": "నలు",
+  "page": 132,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 306,
+  "old": "అపహరించి",
+  "why": "అపహరించబడిన",
+  "count": 1,
+  "new": "అపహరించ",
+  "page": 133,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 308,
+  "old": "ఏంతో",
+  "why": "ఎంతో",
+  "count": 1,
+  "new": "ఎంతో",
+  "page": 134,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 308,
+  "old": "వారరోత్తమా",
+  "why": "వానర",
+  "count": 1,
+  "new": "వానరోత్తమా",
+  "page": 134,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 309,
+  "old": "నిన్నపహహరించి",
+  "why": "రెండుసార్లు హ",
+  "count": 1,
+  "new": "నిన్నపహరించి",
+  "page": 134,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 310,
+  "old": "నాలు",
+  "why": "నలు వైపులా",
+  "count": 1,
+  "new": "నలు",
+  "page": 135,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 310,
+  "old": "వారంమంతా",
+  "why": "వారమంతా",
+  "count": 1,
+  "new": "వారమంతా",
+  "page": 135,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 310,
+  "old": "ప్రాయోపవేషము",
+  "why": "ప్రాయోపవేశము (శ)",
+  "count": 1,
+  "new": "ప్రాయోపవేశము",
+  "page": 135,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 310,
+  "old": "ఉన్నవని",
+  "why": "నీవు ఉన్నావు",
+  "count": 1,
+  "new": "ఉన్నావని",
+  "page": 135,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 313,
+  "old": "చింత క్రాంతుడై",
+  "why": "చింతాక్రాంతుడు",
+  "count": 1,
+  "new": "చింతాక్రాంతుడై",
+  "page": 136,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 314,
+  "old": "రావణుడుపెడ",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "రావణుడు పెడ",
+  "page": 136,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 315,
+  "old": "నిన్న",
+  "why": "నిన్ను తీసుకొని",
+  "count": 1,
+  "new": "నిన్ను",
+  "page": 137,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 316,
+  "old": "సీతాదేవికితన",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "సీతాదేవికి తన",
+  "page": 137,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 317,
+  "old": "ధర్మమూ",
+  "why": "ధర్మము ననుసరించి",
+  "count": 1,
+  "new": "ధర్మము",
+  "page": 138,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 317,
+  "old": "నాధుడు",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "నాథుడు",
+  "page": 138,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 319,
+  "old": "కొద్దీ",
+  "why": "కొద్ది సేపు",
+  "count": 1,
+  "new": "కొద్ది",
+  "page": 139,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 321,
+  "old": "జగన్నాధుడైన",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "జగన్నాథుడైన",
+  "page": 140,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 325,
+  "old": "మనిశిల",
+  "why": "మణి (ణ)",
+  "count": 1,
+  "new": "మణిశిల",
+  "page": 141,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 326,
+  "old": "గట్టెంక్కించును",
+  "why": "గట్టెక్కించు",
+  "count": 1,
+  "new": "గట్టెక్కించును",
+  "page": 141,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 329,
+  "old": "ఘడియను",
+  "why": "ద్వారపు గడియ (గ)",
+  "count": 1,
+  "new": "గడియను",
+  "page": 143,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 331,
+  "old": "చుడనైతిని",
+  "why": "చూచు",
+  "count": 1,
+  "new": "చూడనైతిని",
+  "page": 143,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 331,
+  "old": "గిరా గిరా",
+  "why": "గిరగిరా",
+  "count": 1,
+  "new": "గిరగిరా",
+  "page": 144,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 331,
+  "old": "యుద్ధమకు",
+  "why": "యుద్ధమునకు",
+  "count": 1,
+  "new": "యుద్ధమునకు",
+  "page": 144,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 333,
+  "old": "ఆవీర",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ వీర",
+  "page": 145,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 334,
+  "old": "కుమారులందరినీసైన్యంతో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "కుమారులందరినీ సైన్యంతో",
+  "page": 145,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 335,
+  "old": "దెబ్బకురథాశ్వాలతో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "దెబ్బకు రథాశ్వాలతో",
+  "page": 146,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 335,
+  "old": "చంపిప్రళయకాల",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "చంపి ప్రళయకాల",
+  "page": 146,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 336,
+  "old": "పరమవత్సాహంతో",
+  "why": "ఉత్సాహము",
+  "count": 1,
+  "new": "పరమోత్సాహంతో",
+  "page": 146,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 337,
+  "old": "చుడగానే",
+  "why": "చూచు",
+  "count": 1,
+  "new": "చూడగానే",
+  "page": 147,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 337,
+  "old": "గిరా గిరా",
+  "why": "గిరగిరా",
+  "count": 1,
+  "new": "గిరగిరా",
+  "page": 147,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 337,
+  "old": "డి",
+  "why": "నేలపై పడి",
+  "count": 1,
+  "new": "పడి",
+  "page": 147,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 339,
+  "old": "తిరిగు",
+  "why": "తిరుగుచున్న",
+  "count": 1,
+  "new": "తిరుగు",
+  "page": 148,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 339,
+  "old": "బ్రహ్మాస్తము",
+  "why": "అస్త్రము",
+  "count": 1,
+  "new": "బ్రహ్మాస్త్రము",
+  "page": 148,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 340,
+  "old": "వేసినంతనేబ్రహ్మాస్త్రము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "వేసినంతనే బ్రహ్మాస్త్రము",
+  "page": 149,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 340,
+  "old": "బంధీగా",
+  "why": "బందీ (ద)",
+  "count": 1,
+  "new": "బందీగా",
+  "page": 148,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 344,
+  "old": "నాధుడైన",
+  "why": "నాథ (థ)",
+  "count": 1,
+  "new": "నాథుడైన",
+  "page": 151,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 346,
+  "old": "విజ్ఞ్యానము",
+  "why": "విజ్ఞానము",
+  "count": 1,
+  "new": "విజ్ఞానము",
+  "page": 151,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 346,
+  "old": "సరియిన",
+  "why": "సరియైన",
+  "count": 1,
+  "new": "సరియైన",
+  "page": 152,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 346,
+  "old": "సరిన",
+  "why": "సరైన",
+  "count": 1,
+  "new": "సరైన",
+  "page": 152,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 346,
+  "old": "అందరుకూ",
+  "why": "అందరికీ",
+  "count": 1,
+  "new": "అందరికీ",
+  "page": 152,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 347,
+  "old": "నిప్పంటిచిరి",
+  "why": "అంటించు",
+  "count": 1,
+  "new": "నిప్పంటించిరి",
+  "page": 152,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 350,
+  "old": "దగ్ధమైనర్చెను",
+  "why": "ఒనర్చు",
+  "count": 1,
+  "new": "దగ్ధమొనర్చెను",
+  "page": 153,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 352,
+  "old": "ఎక్కడ",
+  "why": "ఎక్కడా ఉండడు",
+  "count": 1,
+  "new": "ఎక్కడా",
+  "page": 154,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 352,
+  "old": "బూడిదిలో",
+  "why": "బూడిద",
+  "count": 1,
+  "new": "బూడిదలో",
+  "page": 154,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 352,
+  "old": "సీతాకేమైనదో",
+  "why": "సీతకు",
+  "count": 1,
+  "new": "సీతకేమైనదో",
+  "page": 154,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 352,
+  "old": "మాత్రమూ",
+  "why": "మాత్రము",
+  "count": 1,
+  "new": "మాత్రము",
+  "page": 154,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 353,
+  "old": "తీక్షణమైన",
+  "why": "తీక్ష్ణము",
+  "count": 1,
+  "new": "తీక్ష్ణమైన",
+  "page": 155,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 354,
+  "old": "అంగదునుకి",
+  "why": "అంగదునికి",
+  "count": 1,
+  "new": "అంగదునికి",
+  "page": 156,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 354,
+  "old": "భరతుడు",
+  "why": "పరమానంద భరితుడు",
+  "count": 1,
+  "new": "భరితుడు",
+  "page": 156,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 355,
+  "old": "ఆపర్వతము",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ పర్వతము",
+  "page": 156,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 355,
+  "old": "వచ్ఛిన్నాని",
+  "why": "వచ్చితిని అని",
+  "count": 1,
+  "new": "వచ్చితినని",
+  "page": 156,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 355,
+  "old": "అయన",
+  "why": "ఆయన",
+  "count": 1,
+  "new": "ఆయన",
+  "page": 156,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 355,
+  "old": "యోజములకు",
+  "why": "యోజనము",
+  "count": 1,
+  "new": "యోజనములకు",
+  "page": 157,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 355,
+  "old": "సురుసా",
+  "why": "సురస",
+  "count": 1,
+  "new": "సురసా",
+  "page": 157,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 355,
+  "old": "నాన్నాశీర్వదించి",
+  "why": "నన్ను ఆశీర్వదించి",
+  "count": 1,
+  "new": "నన్నాశీర్వదించి",
+  "page": 156,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 356,
+  "old": "ఆదెబ్బకు",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ దెబ్బకు",
+  "page": 157,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 357,
+  "old": "స్త్రీలకాపలాలో",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "స్త్రీల కాపలాలో",
+  "page": 157,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 358,
+  "old": "బుధ్ధి",
+  "why": "బుద్ధి (ద్ధ)",
+  "count": 1,
+  "new": "బుద్ధి",
+  "page": 158,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 359,
+  "old": "నాతొ",
+  "why": "తో",
+  "count": 1,
+  "new": "నాతో",
+  "page": 158,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 361,
+  "old": "నాతొ",
+  "why": "తో",
+  "count": 1,
+  "new": "నాతో",
+  "page": 159,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 362,
+  "old": "మరోకుమారుని",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "మరో కుమారుని",
+  "page": 160,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 363,
+  "old": "అన్నీ",
+  "why": "అన్ని దిక్కులకు",
+  "count": 1,
+  "new": "అన్ని",
+  "page": 160,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 365,
+  "old": "దుఖంతో",
+  "why": "దుఃఖము",
+  "count": 1,
+  "new": "దుఃఖంతో",
+  "page": 162,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 367,
+  "old": "ధ్వసమొనర్చిరి",
+  "why": "ధ్వంసము",
+  "count": 1,
+  "new": "ధ్వంసమొనర్చిరి",
+  "page": 163,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 368,
+  "old": "శ్రీఘ్రముగా",
+  "why": "శీఘ్రము",
+  "count": 1,
+  "new": "శీఘ్రముగా",
+  "page": 164,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 369,
+  "old": "ఆసాధ్వికి",
+  "why": "కలిసిపోయిన పదాలు",
+  "count": 1,
+  "new": "ఆ సాధ్వికి",
+  "page": 164,
+  "version": "v8"
+ },
+ {
+  "part": "04-aranya-kishkindha-sundara-kanda",
+  "para": 369,
+  "old": "మణిసిలపై",
+  "why": "శిల (శ)",
+  "count": 1,
+  "new": "మణిశిలపై",
+  "page": 164,
+  "version": "v8"
  }
 ]
