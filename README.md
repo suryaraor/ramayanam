@@ -47,6 +47,36 @@ node tools/build-manifest.mjs
 
 Add new rules to `RULES` in `tools/proofread.py`. Rerunning it only adds new changes to the list.
 
+## Editable Google Docs
+
+Each part is also an editable Google Doc, in the Drive folder
+[Srimad Ramayanam (Google Docs)](https://drive.google.com/drive/folders/1p_Bfiy7W4QqlU3LgCXsJNiT0A1T7B2Ng)
+(document IDs in `tools/gdocs.json`). Edit the text there; the portal follows. A Doc exported back to
+Word gives exactly the paragraphs the PDFs are built from, so formatting in the Doc doesn't matter.
+
+`tools/gdocs-sync.py` compares, paragraph by paragraph, three versions of each part: the text at the
+last sync (`tools/gdocs-base/`), `sources/<part>.docx`, and the Doc just downloaded as Word.
+
+### How to sync (a Claude session with the Google Drive and Docs connectors)
+
+For each part in `tools/gdocs.json`:
+
+1. Download the Doc as Word (Drive `download_file_content`, export type
+   `application/vnd.openxmlformats-officedocument.wordprocessingml.document`).
+2. `python tools/gdocs-sync.py sync <part> <downloaded.docx>`
+   * `SAME`: nothing to do.
+   * `PULLED`: the Doc's edits are now in `sources/<part>.docx`.
+   * `PUSH`: local edits (from `proofread.py`, `tidy.py` or review-note fixes) aren't in the Doc yet.
+     Send `tools/gdocs-base/<part>.push.json` to Docs `update_doc` as the request list, then go back to step 1.
+   * `CONFLICT`: the same paragraph was changed on both sides, or paragraphs were added/removed locally.
+     Make that change in the Doc by hand, then go back to step 1.
+3. For every part that was pulled: rebuild as in "Spelling corrections" above
+   (`build-pdfs.py <part>`, `corrections-page.py`, `build-manifest.mjs`), rerun `review-data.py` and
+   republish the review page, then commit (including `tools/gdocs-base/`) and push.
+
+`python tools/gdocs-sync.py status` lists parts with local edits not yet sent to the Docs.
+Edits made only to the Word files are never lost: the next sync pushes them into the Doc.
+
 ## What readers can do
 
 | Where | Action |
