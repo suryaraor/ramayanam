@@ -74,6 +74,11 @@ For each part in `tools/gdocs.json`:
    (`build-pdfs.py <part>`, `corrections-page.py`, `build-manifest.mjs`), rerun `review-data.py` and
    republish the review page, then commit (including `tools/gdocs-base/`) and push.
 
+**Every day at 9 AM** the Windows task "Ramayanam Google Docs sync" runs `tools/gdocs-daily.ps1`, which has
+Claude Code follow `tools/gdocs-daily.md`: review each edit made in the Docs (`gdocs-sync.py review`),
+publish the good ones (`apply`, rebuilt PDFs, a new dated version on the corrections page, commit and push)
+and hold back anything that looks accidental (`tools/gdocs-held.json`). Logs: `%LOCALAPPDATA%\ramayanam-sync\`.
+
 `python tools/gdocs-sync.py status` lists parts with local edits not yet sent to the Docs.
 Edits made only to the Word files are never lost: the next sync pushes them into the Doc.
 
